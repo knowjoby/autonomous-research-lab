@@ -1,0 +1,155 @@
+{
+  "papers": [],
+  "discussions": [
+    {
+      "title": "Attention Kmart shoppers – music played over the store PA",
+      "url": "https://www.attentionshoppers.net/",
+      "score": 133
+    },
+    {
+      "title": "Optimizing Rustc's next trait solver",
+      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+      "score": 59
+    },
+    {
+      "title": "PocketBase has moved off GitHub",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "score": 262
+    },
+    {
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "url": "https://tinysfo.com/",
+      "score": 383
+    },
+    {
+      "title": "The importance of understanding what the fuck is going on",
+      "url": "https://blog.jsbarretto.com/post/understanding",
+      "score": 254
+    },
+    {
+      "title": "Gmail \"Send as\" ends January 2027",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "score": 357
+    },
+    {
+      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+      "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+      "score": 32
+    },
+    {
+      "title": "The Rise of Low Precision Floating Point",
+      "url": "https://arxiv.org/abs/2611.00301",
+      "score": 13
+    },
+    {
+      "title": "Lua as a Query Language",
+      "url": "https://remy.wang/blog/lua-ql.html",
+      "score": 54
+    },
+    {
+      "title": "Computer Disease (2020)",
+      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+      "score": 228
+    },
+    {
+      "title": "Silently degrading the model's capabilities is sabotage",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "score": 758
+    },
+    {
+      "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+      "url": "https://github.com/petabyt/clanker-rkqemu",
+      "score": 3
+    },
+    {
+      "title": "Cryptography Incident Review Group",
+      "url": "https://cirg.org/",
+      "score": 37
+    },
+    {
+      "title": "Audible removes download option for purchased audiobooks",
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "score": 1256
+    },
+    {
+      "title": "Hacker Laws",
+      "url": "https://github.com/dwmkerr/hacker-laws",
+      "score": 8
+    },
+    {
+      "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+      "score": 181
+    },
+    {
+      "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
+      "url": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
+      "score": 40
+    },
+    {
+      "title": "Show HN: Archive95, an independent archive of the early web",
+      "url": "https://archive95.net/",
+      "score": 87
+    },
+    {
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "score": 297
+    },
+    {
+      "title": "Tilapia are multi-jawed monsters",
+      "url": "https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/",
+      "score": 70
+    },
+    {
+      "title": "Guitar Hero, but for Hand Bells",
+      "url": "https://dingdonghero.com",
+      "score": 4
+    },
+    {
+      "title": "Werner Vogels' Tech predictions for 2027 and beyond",
+      "url": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
+      "score": 72
+    },
+    {
+      "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
+      "url": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
+      "score": 81
+    },
+    {
+      "title": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
+      "url": "https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive",
+      "score": 99
+    },
+    {
+      "title": "Doug Lea's Malloc",
+      "url": "https://gee.cs.oswego.edu/dl/html/malloc.html",
+      "score": 18
+    },
+    {
+      "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+      "url": "https://github.com/Zabaca/peat",
+      "score": 59
+    },
+    {
+      "title": "Diablo II",
+      "url": "https://www.filfre.net/2026/11/diablo-ii/",
+      "score": 279
+    },
+    {
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "score": 952
+    },
+    {
+      "title": "Farewell",
+      "url": "https://github.com/p-e-w/heretic/issues/601",
+      "score": 1095
+    },
+    {
+      "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+      "url": "https://trost.co/venndetta/",
+      "score": 42
+    }
+  ]
+}
