@@ -2,154 +2,154 @@
   "papers": [],
   "discussions": [
     {
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "score": 290
+    },
+    {
+      "title": "Disk Utility needs loving care and attention",
+      "url": "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/",
+      "score": 61
+    },
+    {
+      "title": "Borland's DOS compilers, rebuilt from their own binaries",
+      "url": "https://github.com/abedegno/borland-reborn",
+      "score": 54
+    },
+    {
+      "title": "Google account banned due to Gemini usage",
+      "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+      "score": 139
+    },
+    {
+      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+      "url": "https://pequalnp.com/pnp",
+      "score": 54
+    },
+    {
+      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "url": "https://arxiv.org/abs/2609.37693",
+      "score": 154
+    },
+    {
       "title": "Attention Kmart shoppers – music played over the store PA",
       "url": "https://www.attentionshoppers.net/",
-      "score": 133
+      "score": 397
     },
     {
-      "title": "Optimizing Rustc's next trait solver",
-      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
-      "score": 59
+      "title": "Get a Cable Modem Go to Jail (1999)",
+      "url": "http://telecom.csail.mit.edu/judy-sammel.html",
+      "score": 93
     },
     {
-      "title": "PocketBase has moved off GitHub",
-      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-      "score": 262
+      "title": "An exhaustive review of design tool hover areas",
+      "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+      "score": 29
     },
     {
-      "title": "Show HN: I made a tiny live replica of SFO",
-      "url": "https://tinysfo.com/",
-      "score": 383
+      "title": "Vernor Vinge: The curse of the mummy's tomb (1992)",
+      "url": "https://akkartik.name/post/straumli",
+      "score": 65
     },
     {
-      "title": "The importance of understanding what the fuck is going on",
-      "url": "https://blog.jsbarretto.com/post/understanding",
-      "score": 254
+      "title": "So You Want to Build a Mainstream Formally Verifiable Language",
+      "url": "https://danilafe.com/blog/verifiable_language/",
+      "score": 26
     },
     {
-      "title": "Gmail \"Send as\" ends January 2027",
-      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-      "score": 357
+      "title": "Your family should have a shared two-factor authentication code",
+      "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+      "score": 13
+    },
+    {
+      "title": "The Math Behind Counter-Strike Surfing",
+      "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
+      "score": 17
     },
     {
       "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
       "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
-      "score": 32
+      "score": 193
     },
     {
-      "title": "The Rise of Low Precision Floating Point",
-      "url": "https://arxiv.org/abs/2611.00301",
-      "score": 13
+      "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
+      "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
+      "score": 106
     },
     {
-      "title": "Lua as a Query Language",
-      "url": "https://remy.wang/blog/lua-ql.html",
-      "score": 54
+      "title": "Show HN: A free online PDF editor that runs in the browser",
+      "url": "https://pdfbop.com/",
+      "score": 3
     },
     {
-      "title": "Computer Disease (2020)",
-      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-      "score": 228
+      "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+      "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+      "score": 326
+    },
+    {
+      "title": "PocketBase has moved off GitHub",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "score": 370
+    },
+    {
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "url": "https://tinysfo.com/",
+      "score": 508
+    },
+    {
+      "title": "Optimizing Rustc's next trait solver",
+      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+      "score": 177
+    },
+    {
+      "title": "Domes",
+      "url": "https://www.shelterpub.com/domes",
+      "score": 24
+    },
+    {
+      "title": "Gmail \"Send as\" ends January 2027",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "score": 511
+    },
+    {
+      "title": "Torqwave – Open-source C++20/JUCE spectral audio editor and DAW (AGPL-3.0)",
+      "url": "https://github.com/BobClawblaw/torqwave",
+      "score": 8
+    },
+    {
+      "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+      "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+      "score": 73
     },
     {
       "title": "Silently degrading the model's capabilities is sabotage",
       "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-      "score": 758
-    },
-    {
-      "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
-      "url": "https://github.com/petabyt/clanker-rkqemu",
-      "score": 3
-    },
-    {
-      "title": "Cryptography Incident Review Group",
-      "url": "https://cirg.org/",
-      "score": 37
+      "score": 940
     },
     {
       "title": "Audible removes download option for purchased audiobooks",
       "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-      "score": 1256
+      "score": 1408
     },
     {
-      "title": "Hacker Laws",
-      "url": "https://github.com/dwmkerr/hacker-laws",
-      "score": 8
-    },
-    {
-      "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
-      "score": 181
-    },
-    {
-      "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
-      "url": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
-      "score": 40
-    },
-    {
-      "title": "Show HN: Archive95, an independent archive of the early web",
-      "url": "https://archive95.net/",
-      "score": 87
-    },
-    {
-      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-      "score": 297
-    },
-    {
-      "title": "Tilapia are multi-jawed monsters",
-      "url": "https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/",
-      "score": 70
+      "title": "Netflix viewers to pay BBC license fee even if they don't watch BBC",
+      "url": "https://www.theguardian.com/politics/live/2026/nov/29/labour-bbc-iplayer-licence-fee-netflix-disney-amazon-prime-education-misinformation-curriculum-latest-news-updates",
+      "score": 12
     },
     {
       "title": "Guitar Hero, but for Hand Bells",
       "url": "https://dingdonghero.com",
-      "score": 4
+      "score": 66
     },
     {
-      "title": "Werner Vogels' Tech predictions for 2027 and beyond",
-      "url": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
-      "score": 72
+      "title": "Computer Disease (2020)",
+      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+      "score": 254
     },
     {
-      "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
-      "url": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
-      "score": 81
-    },
-    {
-      "title": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
-      "url": "https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive",
-      "score": 99
-    },
-    {
-      "title": "Doug Lea's Malloc",
-      "url": "https://gee.cs.oswego.edu/dl/html/malloc.html",
-      "score": 18
-    },
-    {
-      "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
-      "url": "https://github.com/Zabaca/peat",
-      "score": 59
-    },
-    {
-      "title": "Diablo II",
-      "url": "https://www.filfre.net/2026/11/diablo-ii/",
-      "score": 279
-    },
-    {
-      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "score": 952
-    },
-    {
-      "title": "Farewell",
-      "url": "https://github.com/p-e-w/heretic/issues/601",
-      "score": 1095
-    },
-    {
-      "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
-      "url": "https://trost.co/venndetta/",
-      "score": 42
+      "title": "Hacker Laws",
+      "url": "https://github.com/dwmkerr/hacker-laws",
+      "score": 89
     }
   ]
 }
