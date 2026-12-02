@@ -1,0 +1,155 @@
+{
+  "papers": [],
+  "discussions": [
+    {
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "score": 927
+    },
+    {
+      "title": "Advent of Code 2026",
+      "url": "https://adventofcode.com/",
+      "score": 351
+    },
+    {
+      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+      "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+      "score": 121
+    },
+    {
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "score": 423
+    },
+    {
+      "title": "Warren Buffett has died",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "score": 891
+    },
+    {
+      "title": "ATProto's private data protocol is now in beta",
+      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+      "score": 217
+    },
+    {
+      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+      "score": 65
+    },
+    {
+      "title": "So you just bought a $450M Leonardo da Vinci painting. Now what? (2017)",
+      "url": "https://news.artnet.com/market/so-you-just-bought-a-450-million-da-vinci-now-what-1156268",
+      "score": 34
+    },
+    {
+      "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+      "url": "https://caveman.so/news/introducing-caveling-2-mini",
+      "score": 69
+    },
+    {
+      "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
+      "url": "https://spectrum.ieee.org/sram-memory-z2ram",
+      "score": 68
+    },
+    {
+      "title": "The cost of a story, and how it’s gone since we removed the paywall",
+      "url": "https://www.sltrib.com/annual-report-2026/",
+      "score": 59
+    },
+    {
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "score": 181
+    },
+    {
+      "title": "Cryptopocalypse",
+      "url": "https://www.argmin.net/p/cryptopocalypse",
+      "score": 466
+    },
+    {
+      "title": "TCP/IP over the air with LinHT",
+      "url": "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/",
+      "score": 112
+    },
+    {
+      "title": "Micromorts – visualizing your chances of dying doing everyday activities",
+      "url": "https://hugo0.com/micromorts",
+      "score": 299
+    },
+    {
+      "title": "GTA 6 and the weaponization of copyright",
+      "url": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
+      "score": 197
+    },
+    {
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "score": 332
+    },
+    {
+      "title": "Unnatural Maths",
+      "url": "https://www.lrb.co.uk/blog/2026/december/unnatural-maths",
+      "score": 60
+    },
+    {
+      "title": "Amazon S3 now supports reading parts of multipart uploads in progress",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/",
+      "score": 132
+    },
+    {
+      "title": "Michael Caine has died",
+      "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+      "score": 523
+    },
+    {
+      "title": "Lithography War: Never Interrupt the Enemy",
+      "url": "https://lithowar.com/lithography-war/",
+      "score": 4
+    },
+    {
+      "title": "The invention of the supermarket",
+      "url": "https://www.worksinprogress.news/p/the-invention-of-the-supermarket",
+      "score": 61
+    },
+    {
+      "title": "Goals don't work. Rely on your values",
+      "url": "https://adam.ci/train/goals-do-not-work/",
+      "score": 414
+    },
+    {
+      "title": "The cost of misdiagnosing a performance problem",
+      "url": "https://www.modernleader.is/p/the-cost-of-misdiagnosing-a-performance-problem",
+      "score": 20
+    },
+    {
+      "title": "Jovial J73 Compiler",
+      "url": "https://github.com/Zaneham/jovial-compiler",
+      "score": 25
+    },
+    {
+      "title": "Cause of FAA systems failure that grounded flights identified, L3Harris says",
+      "url": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
+      "score": 197
+    },
+    {
+      "title": "How Neo4j built a graph database in 20 years and 10 weeks",
+      "url": "https://gdb-engines.com/blog/how-neo4j-built-a-graph-database/",
+      "score": 96
+    },
+    {
+      "title": "Baggins End",
+      "url": "https://www.bagginsend.net/",
+      "score": 92
+    },
+    {
+      "title": "Roald Dahl's contribution to neurosurgery: the Wade-Dahl-Till shunt",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3029661/",
+      "score": 156
+    },
+    {
+      "title": "C++ needs to catch up",
+      "url": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
+      "score": 312
+    }
+  ]
+}
