@@ -4,147 +4,147 @@
     {
       "title": "GPT-6.3 Astra",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "score": 1010
+      "score": 1308
     },
     {
       "title": "Cosmopolitan v5.0",
       "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
-      "score": 55
+      "score": 223
     },
     {
       "title": "Portable Markdown – A PDF Alternative",
       "url": "https://portablemarkdown.com",
-      "score": 140
+      "score": 313
     },
     {
       "title": "Show HN: I built a retro game console for my kids",
       "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
-      "score": 51
-    },
-    {
-      "title": "PostHog got attacked and what we're doing about it",
-      "url": "https://posthog.com/blog/posthog-attack-dec-2026",
-      "score": 55
-    },
-    {
-      "title": "Jank is being renamed to ClojureNative",
-      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-      "score": 261
+      "score": 191
     },
     {
       "title": "Detecting unreported random number generation in scientific papers",
       "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
-      "score": 60
+      "score": 238
     },
     {
-      "title": "OpenFace – A permanent archive for open-source AI models",
-      "url": "https://openface.co/",
-      "score": 854
+      "title": "How Diplomats See the World",
+      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "score": 124
     },
     {
-      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-      "score": 180
+      "title": "Jank is being renamed to ClojureNative",
+      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "score": 347
+    },
+    {
+      "title": "TensorFlow Enters Maintenance Mode",
+      "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+      "score": 73
     },
     {
       "title": "A kind thing more people should do",
       "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
-      "score": 57
+      "score": 162
     },
     {
-      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
-      "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
-      "score": 456
+      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "url": "https://eraofai.org/",
+      "score": 41
     },
     {
-      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-      "url": "https://arxiv.org/abs/2509.24372",
-      "score": 168
-    },
-    {
-      "title": "Lean is cool, but have you heard of Dafny?",
-      "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
-      "score": 151
-    },
-    {
-      "title": "Radius",
-      "url": "https://earendil.com/posts/radius/",
-      "score": 236
-    },
-    {
-      "title": "A Statement from Cryptography Researchers",
-      "url": "https://cryptography-letter.ai",
-      "score": 330
-    },
-    {
-      "title": "IBM banning communications about HashiCorp incident",
-      "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
-      "score": 274
+      "title": "I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet",
+      "url": "https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html",
+      "score": 47
     },
     {
       "title": "Crush v1.0",
       "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
-      "score": 162
+      "score": 209
+    },
+    {
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "score": 358
+    },
+    {
+      "title": "A Statement from Cryptography Researchers",
+      "url": "https://cryptography-letter.ai",
+      "score": 402
     },
     {
       "title": "My bike was stolen. I tracked it down and got it back",
       "url": "https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back",
-      "score": 71
+      "score": 166
     },
     {
-      "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
-      "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
-      "score": 75
+      "title": "Raymond Roussel's 1914 novel anticipated the age of digital resurrection",
+      "url": "https://blue-continuum.com/the-invention-of-immortality",
+      "score": 19
     },
     {
-      "title": "DeepSeek weighs $250B IPO, filing by February",
-      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
-      "score": 459
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "score": 197
+    },
+    {
+      "title": "Radius",
+      "url": "https://earendil.com/posts/radius/",
+      "score": 271
+    },
+    {
+      "title": "Lean is cool, but have you heard of Dafny?",
+      "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
+      "score": 199
+    },
+    {
+      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+      "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+      "score": 544
     },
     {
       "title": "France's first electronic instrument library to open in Saint-Denis",
       "url": "https://djmag.com/news/frances-first-electronic-instrument-library-open-saint-denis",
-      "score": 5
+      "score": 44
+    },
+    {
+      "title": "PostHog got attacked and what we're doing about it",
+      "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+      "score": 128
     },
     {
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
       "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "score": 1777
+      "score": 1924
     },
     {
-      "title": "Compromising Global Passport, Visa and Immigration Systems",
-      "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
-      "score": 466
-    },
-    {
-      "title": "Designing fault-tolerant industrial networks: Lessons learned the hard way",
-      "url": "https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn",
-      "score": 50
-    },
-    {
-      "title": "Secret Squares: Why Do Quadratic Forms Rule Physics?",
-      "url": "https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/",
-      "score": 71
-    },
-    {
-      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-      "url": "https://twitter.com/jcenters/status/2131159012800626885",
-      "score": 305
-    },
-    {
-      "title": "Show HN: Danish public transport isochrones computed in the browser",
-      "url": "https://www.isochrone.dk/",
-      "score": 52
+      "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
+      "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
+      "score": 95
     },
     {
       "title": "Drones that land on live power lines and recharge from the magnetic field",
       "url": "https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/",
-      "score": 93
+      "score": 140
     },
     {
-      "title": "Earliest evidence of human ancestors butchering an elephant, 2.6M years ago",
-      "url": "https://www.smithsonianmag.com/smart-news/researchers-in-ethiopia-unearthed-the-earliest-evidence-of-human-ancestors-butchering-an-elephant-2-millions-years-ago-180990020/",
-      "score": 81
+      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+      "url": "https://twitter.com/jcenters/status/2131159012800626885",
+      "score": 417
+    },
+    {
+      "title": "Secret Squares: Why Do Quadratic Forms Rule Physics?",
+      "url": "https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/",
+      "score": 99
+    },
+    {
+      "title": "My trivial, but fun, new finding in number theory",
+      "url": "https://garyrobinson.net/2026/12/09/my-trivial-but-fun-new-finding-in-number-theory/",
+      "score": 6
+    },
+    {
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "url": "https://openface.co/",
+      "score": 942
     }
   ]
 }
