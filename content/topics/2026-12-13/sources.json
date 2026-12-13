@@ -4,142 +4,147 @@
     {
       "title": "I found re-used images in Alzheimer's papers",
       "url": "https://science.caseyhandmer.com/alzheimers/",
-      "score": 215
+      "score": 451
     },
     {
       "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
       "url": "https://math.mit.edu/~drew/erh/",
-      "score": 63
+      "score": 297
+    },
+    {
+      "title": "Memory safe C and C++, checked at compile time",
+      "url": "https://safe-c-project.github.io/",
+      "score": 19
+    },
+    {
+      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+      "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+      "score": 27
     },
     {
       "title": "The abc conjecture [pdf]",
       "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-      "score": 459
+      "score": 527
     },
     {
-      "title": "Why JRR Tolkien never goes out of date",
-      "url": "https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date",
+      "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
+      "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
+      "score": 61
+    },
+    {
+      "title": "Installing PWA just became way easier",
+      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+      "score": 130
+    },
+    {
+      "title": "Where does P-256 live in a passport?",
+      "url": "https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/",
+      "score": 34
+    },
+    {
+      "title": "Cat Petting Simulator",
+      "url": "https://pet-the-cat.pages.dev/",
+      "score": 221
+    },
+    {
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "url": "https://github.com/McFredward/TableTop-Beamer",
+      "score": 317
+    },
+    {
+      "title": "SSH-only operating system for the Macintosh SE",
+      "url": "https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/",
+      "score": 23
+    },
+    {
+      "title": "Unblockable Communication with Gravity [pdf]",
+      "url": "https://arxiv.org/abs/2511.16710",
       "score": 23
     },
     {
       "title": "Zinc: An OCaml Bytecode CPU on FPGA",
       "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
-      "score": 67
+      "score": 110
     },
     {
-      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-      "url": "https://github.com/McFredward/TableTop-Beamer",
-      "score": 253
+      "title": "Play accordion on your laptop keyboard",
+      "url": "https://tylerwhughes.com/accordion/",
+      "score": 23
     },
     {
       "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
       "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
-      "score": 265
-    },
-    {
-      "title": "Acorn Computers co-founder Chris Curry dies aged 80",
-      "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
-      "score": 131
-    },
-    {
-      "title": "BMDS – Bare Metal Do Stuff",
-      "url": "https://github.com/jthwho/bmds",
-      "score": 18
-    },
-    {
-      "title": "Building a 3″ 1S Toothpick FPV Drone",
-      "url": "https://www.jakobmaier.at/posts/3-inch-toothpick-drone/",
-      "score": 21
+      "score": 317
     },
     {
       "title": "Critical security update in Home Assistant 2026.12.2",
       "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
-      "score": 139
+      "score": 209
     },
     {
-      "title": "A Brain Tumor Patient's Journey",
-      "url": "https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/",
-      "score": 59
+      "title": "Teaching distributed SQLite to agree on what time it is",
+      "url": "https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/",
+      "score": 30
     },
     {
-      "title": "Algebraic Independence of Odd Zeta Values [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
-      "score": 18
+      "title": "The Squishy Physics Behind Sticky Notes",
+      "url": "https://now.tufts.edu/2026/11/30/squishy-physics-behind-sticky-notes",
+      "score": 5
     },
     {
-      "title": "Cat Petting Simulator",
-      "url": "https://pet-the-cat.pages.dev/",
-      "score": 65
+      "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+      "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
+      "score": 193
     },
     {
-      "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
-      "url": "https://github.com/tuct/alpstuga-esphome",
-      "score": 53
+      "title": "SciFi Book Awards Browser",
+      "url": "https://claude.ai/artifact/LFheRdvYsk5K48BocLPCSb#grid",
+      "score": 6
     },
     {
-      "title": "Sony's Camera BootROM Backdoor",
-      "url": "https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html",
-      "score": 55
+      "title": "BMDS – Bare Metal Do Stuff",
+      "url": "https://github.com/jthwho/bmds",
+      "score": 70
+    },
+    {
+      "title": "Building a 3″ 1S Toothpick FPV Drone",
+      "url": "https://www.jakobmaier.at/posts/3-inch-toothpick-drone/",
+      "score": 73
+    },
+    {
+      "title": "An Agreement with André, and What's Next",
+      "url": "https://rubycentral.org/news/an-agreement-and-whats-next/",
+      "score": 8
     },
     {
       "title": "How Diplomats See the World",
       "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
-      "score": 631
+      "score": 716
     },
     {
-      "title": "Stop the STOP CSAM Act",
-      "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
-      "score": 883
+      "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
+      "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+      "score": 138
     },
     {
-      "title": "Show HN: No Slop UI",
-      "url": "https://no-slop-ui.dev/",
-      "score": 92
+      "title": "Algebraic Independence of Odd Zeta Values [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+      "score": 57
     },
     {
-      "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
-      "url": "https://github.com/Pauli1Go/a12z-linux",
-      "score": 22
+      "title": "The Libels of James VI and I",
+      "url": "https://www.historytoday.com/archive/feature/libels-james-vi-and-i",
+      "score": 7
     },
     {
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-      "score": 88
+      "title": "OriDomi – fold the DOM like paper",
+      "url": "https://oridomi.dmotz.net/",
+      "score": 8
     },
     {
-      "title": "The Making of a Market Maker (2025)",
-      "url": "https://colossus.com/article/thomas-peterffy-market-maker/",
-      "score": 13
-    },
-    {
-      "title": "Show HN: Building a peer to peer \"internet\"",
-      "url": "https://github.com/plainprince/pwb",
-      "score": 207
-    },
-    {
-      "title": "Show HN: Turning an old iPad into an always-on wall dashboard",
-      "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
-      "score": 69
-    },
-    {
-      "title": "QEMU is wasting your time",
-      "url": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
-      "score": 132
-    },
-    {
-      "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
-      "url": "https://github.com/dadanobel/ptolemy",
-      "score": 92
-    },
-    {
-      "title": "Where we live, and where we don't",
-      "url": "https://wherewelive.bogachev.fr/",
-      "score": 149
-    },
-    {
-      "title": "The First Tandy Business Computer",
-      "url": "https://tandy10.com/",
-      "score": 56
+      "title": "A Brain Tumor Patient's Journey",
+      "url": "https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/",
+      "score": 86
     }
   ]
 }
