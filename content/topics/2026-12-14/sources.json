@@ -2,144 +2,149 @@
   "papers": [],
   "discussions": [
     {
-      "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
-      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
-      "score": 35
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "score": 1305
     },
     {
-      "title": "I’m leaving Canonical and planning to support open source software in Namibia",
-      "url": "https://vurt.org/articles/leaving-canonical/",
-      "score": 508
+      "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+      "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+      "score": 1394
+    },
+    {
+      "title": "Service Degradation on Microsoft 365",
+      "url": "https://status.cloud.microsoft/#2026-12-14",
+      "score": 157
+    },
+    {
+      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+      "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+      "score": 33
+    },
+    {
+      "title": "HashiCorp HCP Terraform is still down after the weekend",
+      "url": "https://status.hashicorp.com",
+      "score": 323
+    },
+    {
+      "title": "Agent Orange Associated with Higher Myelodysplastic Syndromes in Vietnam Vets",
+      "url": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
+      "score": 36
+    },
+    {
+      "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+      "score": 367
+    },
+    {
+      "title": "Show HN: Grad – open-source post-training stack for developers",
+      "url": "https://github.com/gradiated/grad",
+      "score": 25
+    },
+    {
+      "title": "GPUI Kit 1.0",
+      "url": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
+      "score": 99
+    },
+    {
+      "title": "New version of Monica, the personal CRM",
+      "url": "https://www.monicahq.com/en/blog/open-to-everyone/",
+      "score": 6
+    },
+    {
+      "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+      "url": "https://agentjam.com",
+      "score": 29
+    },
+    {
+      "title": "Algorithmic Wage Experiments Destabilize Nursing",
+      "url": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
+      "score": 134
+    },
+    {
+      "title": "Recalculating How We Use WebAssembly",
+      "url": "https://sarah.dev/blog/recalculating-how-we-use-webassembly/",
+      "score": 46
+    },
+    {
+      "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
+      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+      "score": 79
+    },
+    {
+      "title": "Gemini Agent",
+      "url": "https://gemini.google/overview/agent/",
+      "score": 11
+    },
+    {
+      "title": "An O(N) implicit representation for the Koch Snowflake",
+      "url": "https://www.mattkeeter.com/blog/2026-11-23-snowflake/",
+      "score": 41
+    },
+    {
+      "title": "Force People to Form Models",
+      "url": "https://bugsingrass.substack.com/p/some-things-i-noticed-taing",
+      "score": 39
+    },
+    {
+      "title": "Tell Congress: No ID Checks for Open Models – OSAI Defense",
+      "url": "https://osaidefense.org/campaigns/stop-the-trace-act/",
+      "score": 71
+    },
+    {
+      "title": "Anteater Lab – a variation on Langton's Ant that gobbles up the whole board",
+      "url": "https://sites.google.com/view/anteater-lab/",
+      "score": 8
+    },
+    {
+      "title": "Rails-formal: TLA+ models of concurrent designs in Ruby on Rails",
+      "url": "https://github.com/rafaelfranca/rails-formal",
+      "score": 31
+    },
+    {
+      "title": "How do cryptographic algorithms get broken? – Lessons from MD4 and MD5",
+      "url": "https://0xkrt26.github.io/math_behind_security/2026/12/10/md4-md5.html",
+      "score": 40
+    },
+    {
+      "title": "Strudel Flow: a flow-based musical sequencer",
+      "url": "https://xyflow.com/strudel-flow",
+      "score": 87
+    },
+    {
+      "title": "Off-CPU latency profiling on Linux is an unsolved problem (by choice)",
+      "url": "https://nyanpasu64.gitlab.io/blog/perf-off-cpu-profiling/",
+      "score": 42
+    },
+    {
+      "title": "3M open-weight models, and what's inside one",
+      "url": "https://ngrok.com/blog/open-weight-models",
+      "score": 7
+    },
+    {
+      "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+      "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
+      "score": 55
+    },
+    {
+      "title": "Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg",
+      "url": "https://github.com/gnawbit/tabretake",
+      "score": 26
+    },
+    {
+      "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+      "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+      "score": 36
     },
     {
       "title": "Advent of NT4",
       "url": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
-      "score": 14
+      "score": 94
     },
     {
-      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-      "url": "https://gravitylinux.org/blog/m4-release/",
-      "score": 596
-    },
-    {
-      "title": "Loading the Dice in SQLite",
-      "url": "https://philipotoole.com/loading-the-dice-in-sqlite/",
-      "score": 32
-    },
-    {
-      "title": "Soddy's Hexlet",
-      "url": "https://www.futilitycloset.com/2026/11/23/soddys-hexlet/",
-      "score": 19
-    },
-    {
-      "title": "Slatedb, Etcd in Rust",
-      "url": "https://github.com/slatedb/slatedb",
-      "score": 81
-    },
-    {
-      "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
-      "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
-      "score": 383
-    },
-    {
-      "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
-      "url": "https://lasergrid.app/?from=rd-hn2",
-      "score": 128
-    },
-    {
-      "title": "New Written Message from Helen Keller Found in Montana",
-      "url": "https://www.ktvq.com/news/jaw-dropping-message-from-helen-keller-among-findings-at-roundup-library",
-      "score": 19
-    },
-    {
-      "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
-      "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
-      "score": 192
-    },
-    {
-      "title": "First steps on a new server",
-      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
-      "score": 567
-    },
-    {
-      "title": "Cryptography for normies – A brief primer on keys, tactics, and threats",
-      "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-      "score": 56
-    },
-    {
-      "title": "Be sure to clean up your SPF records when moving hosts",
-      "url": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/",
-      "score": 105
-    },
-    {
-      "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
-      "url": "https://colo.to/vtv.html",
-      "score": 93
-    },
-    {
-      "title": "Google Fi adds Verizon as a second 5G network",
-      "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
-      "score": 252
-    },
-    {
-      "title": "A guide through civil court for people who show up alone",
-      "url": "https://free.law/justice-initiatives/litigant-portal/",
-      "score": 188
-    },
-    {
-      "title": "Native macOS on OnePlus Pad 2 Pro",
-      "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
-      "score": 202
-    },
-    {
-      "title": "Interoperable Context",
-      "url": "https://interoperable-context.org/en/letter",
-      "score": 29
-    },
-    {
-      "title": "Opus and Sonnet keep breaking written rules in skills",
-      "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
-      "score": 237
-    },
-    {
-      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
-      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
-      "score": 387
-    },
-    {
-      "title": "TortillaGit: TortoiseGit for Everyone!",
-      "url": "https://tortillagit.org",
-      "score": 46
-    },
-    {
-      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-      "score": 633
-    },
-    {
-      "title": "Rust Needs to Decentralize",
-      "url": "https://jyn.dev/rust-needs-to-decentralize/",
-      "score": 246
-    },
-    {
-      "title": "Serial Diners Official Rules",
-      "url": "https://probability.ca/diners/rules.html",
-      "score": 114
-    },
-    {
-      "title": "The Tiny Chip That Powers Montreal Subway Tickets (2024)",
-      "url": "https://www.righto.com/2024/06/montreal-mifare-ultralight-nfc.html",
-      "score": 89
-    },
-    {
-      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-      "score": 309
-    },
-    {
-      "title": "Bild AI (YC W25) Is a Founding Product Engineer",
-      "url": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
-      "score": 1
+      "title": "Microsoft says \"Windows runs on WinUI\" and shows off Apple's apps",
+      "url": "https://www.windowslatest.com/2026/12/14/microsoft-says-windows-runs-on-winui-and-shows-off-apples-native-apps-but-its-own-outlook-teams-and-weather-apps-are-still-web-based/",
+      "score": 79
     }
   ]
 }
