@@ -2,154 +2,149 @@
   "papers": [],
   "discussions": [
     {
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "score": 680
+    },
+    {
+      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+      "url": "https://github.com/rfgplk/fibmalloc",
+      "score": 31
+    },
+    {
+      "title": "ZRuby: A Ruby Implementation in Zig",
+      "url": "https://github.com/tenderlove/zruby",
+      "score": 65
+    },
+    {
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "score": 78
+    },
+    {
       "title": "Principles of Loop Engineering",
       "url": "https://jonathannen.com/principles-of-loop-engineering/",
-      "score": 32
+      "score": 395
+    },
+    {
+      "title": "Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect",
+      "url": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
+      "score": 65
+    },
+    {
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "score": 30
+    },
+    {
+      "title": "This Weight Does Not Spark Joy",
+      "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
+      "score": 58
+    },
+    {
+      "title": "Perplexity: The Browser in the Agent API",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+      "score": 57
     },
     {
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
       "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "score": 685
+      "score": 853
+    },
+    {
+      "title": "Polish Diacritics: How To?",
+      "url": "https://www.twardoch.com/download/polishhowto/index.html",
+      "score": 106
+    },
+    {
+      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+      "url": "https://arxiv.org/abs/2612.19018",
+      "score": 21
+    },
+    {
+      "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
+      "url": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
+      "score": 124
+    },
+    {
+      "title": "Show HN: QR Torture Lab – 112 simulated QR code stress tests",
+      "url": "https://threedollarqrcode.com/qr-print-lab/",
+      "score": 17
+    },
+    {
+      "title": "Beal's Conjecture has been solved by OpenAI [pdf]",
+      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+      "score": 22
+    },
+    {
+      "title": "Sprites 2",
+      "url": "https://docs.fly.io/sprites/sprites-2/overview",
+      "score": 22
+    },
+    {
+      "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "score": 61
     },
     {
       "title": "Skydive",
       "url": "https://openai.com/index/meet-skydive/",
-      "score": 1477
+      "score": 1626
     },
     {
-      "title": "DeepSeek-v4.1-Flash-1214",
-      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-      "score": 2210
+      "title": "SoundSource 6.3 and New macOS Permissions",
+      "url": "https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/",
+      "score": 6
+    },
+    {
+      "title": "Windows testing 2 new sub system NtBasic and TrustedApp",
+      "url": "https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/",
+      "score": 6
+    },
+    {
+      "title": "Kyber – An OSS in-database reactivity engine for live queries in Postgres",
+      "url": "https://kybersql.com/whitepaper",
+      "score": 11
+    },
+    {
+      "title": "Spanish court has ordered Proton to comply with LaLiga's request and block sites",
+      "url": "https://twitter.com/ProtonVPN/status/2132843995231666445",
+      "score": 82
+    },
+    {
+      "title": "\"Christmascene\": A Christmas tree illuminated by quantum physics",
+      "url": "https://www.admin.ch/en/newnsb/zxLuwCDmpUy5",
+      "score": 52
+    },
+    {
+      "title": "Amazon’s email campaign against NYC’s Intro 518, the Delivery Protection Act",
+      "url": "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/",
+      "score": 111
+    },
+    {
+      "title": "Winamp clone in a 55kb HTML file",
+      "url": "https://github.com/webxos/webXOS/tree/main/mobileamp",
+      "score": 6
+    },
+    {
+      "title": "A Programmable Firewall for Linux",
+      "url": "https://pfw.sh/",
+      "score": 24
+    },
+    {
+      "title": "The Xserve Raid Battery Module Has an iBook G3 Battery Inside",
+      "url": "https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/",
+      "score": 84
     },
     {
       "title": "How to get P-384 certificates from Let's Encrypt",
       "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
-      "score": 168
-    },
-    {
-      "title": "Qualcomm builds its next flagship phone chip like a laptop processor",
-      "url": "https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html",
-      "score": 76
+      "score": 246
     },
     {
       "title": "Technical Review at Oxide",
       "url": "https://rfd.shared.oxide.computer/rfd/0801",
-      "score": 403
-    },
-    {
-      "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
-      "url": "https://github.com/ds-kimi/keytremor",
-      "score": 359
-    },
-    {
-      "title": "Mecari – Japanese pronunciation and pitch accent predictor",
-      "url": "https://google.github.io/mecari/",
-      "score": 53
-    },
-    {
-      "title": "Kill Your Darlings: Your Network Edge Needs to Go",
-      "url": "https://taggart-tech.com/edge/",
-      "score": 132
-    },
-    {
-      "title": "Show HN: Polyhedron nets, rearrange and fold in SVG+JS",
-      "url": "https://erdos.dev/polyhedra/#cuboctahedron",
-      "score": 17
-    },
-    {
-      "title": "Gemini Agent",
-      "url": "https://gemini.google/overview/agent/",
-      "score": 558
-    },
-    {
-      "title": "No home",
-      "url": "https://ethanmarcotte.com/wrote/no-home/",
-      "score": 463
-    },
-    {
-      "title": "Unauthorized access to the information system of France's Ministry of Finance",
-      "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
-      "score": 250
-    },
-    {
-      "title": "HashiCorp HCP Terraform is still down after the weekend",
-      "url": "https://status.hashicorp.com",
-      "score": 654
-    },
-    {
-      "title": "I got hacked and now treat local security with more care",
-      "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
-      "score": 333
-    },
-    {
-      "title": "I cut GTA Online loading times by 70% (2021)",
-      "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
-      "score": 367
-    },
-    {
-      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
-      "url": "https://twitter.com/paulg/status/2132515722815316160",
-      "score": 212
-    },
-    {
-      "title": "Permission received from Arm to keep running this site",
-      "url": "https://arm.jonpalmisc.com/?date=20261214",
-      "score": 841
-    },
-    {
-      "title": "Puffin: A deterministic deflate re-compressor (for patching purposes)",
-      "url": "https://chromium.googlesource.com/chromium/src/third_party/puffin/",
-      "score": 6
-    },
-    {
-      "title": "Relativistic Ringworlds (2019)",
-      "url": "https://oikofuge.com/relativistic-ringworlds/",
-      "score": 23
-    },
-    {
-      "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
-      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
-      "score": 116
-    },
-    {
-      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
-      "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
-      "score": 265
-    },
-    {
-      "title": "Haiku Activity and Contract Report, November 2026",
-      "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
-      "score": 89
-    },
-    {
-      "title": "Beal's Conjecture Solved [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
-      "score": 82
-    },
-    {
-      "title": "Service Degradation on Microsoft 365",
-      "url": "https://status.cloud.microsoft/#2026-12-14",
-      "score": 303
-    },
-    {
-      "title": "LLM Memory Calculator",
-      "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
-      "score": 128
-    },
-    {
-      "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
-      "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
-      "score": 200
-    },
-    {
-      "title": "Simulating iOS and Android",
-      "url": "https://peachsim.com/why",
-      "score": 231
-    },
-    {
-      "title": "Brazil's Nubank will provide an MCP server for AI agents",
-      "url": "https://nu-mcp.nubank.com.br/?lang=en",
-      "score": 66
+      "score": 481
     }
   ]
 }
