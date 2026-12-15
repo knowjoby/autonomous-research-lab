@@ -2,149 +2,154 @@
   "papers": [],
   "discussions": [
     {
+      "title": "Principles of Loop Engineering",
+      "url": "https://jonathannen.com/principles-of-loop-engineering/",
+      "score": 32
+    },
+    {
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
       "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "score": 413
+      "score": 685
     },
     {
       "title": "Skydive",
       "url": "https://openai.com/index/meet-skydive/",
-      "score": 1277
+      "score": 1477
     },
     {
       "title": "DeepSeek-v4.1-Flash-1214",
       "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-      "score": 2029
+      "score": 2210
     },
     {
       "title": "How to get P-384 certificates from Let's Encrypt",
       "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
-      "score": 76
+      "score": 168
     },
     {
       "title": "Qualcomm builds its next flagship phone chip like a laptop processor",
       "url": "https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html",
-      "score": 14
+      "score": 76
     },
     {
       "title": "Technical Review at Oxide",
       "url": "https://rfd.shared.oxide.computer/rfd/0801",
-      "score": 309
+      "score": 403
     },
     {
       "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
       "url": "https://github.com/ds-kimi/keytremor",
-      "score": 268
+      "score": 359
     },
     {
-      "title": "Haiku Activity and Contract Report, November 2026",
-      "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
-      "score": 57
-    },
-    {
-      "title": "Unauthorized access to the information system of France's Ministry of Finance",
-      "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
-      "score": 179
-    },
-    {
-      "title": "Gemini Agent",
-      "url": "https://gemini.google/overview/agent/",
-      "score": 490
+      "title": "Mecari – Japanese pronunciation and pitch accent predictor",
+      "url": "https://google.github.io/mecari/",
+      "score": 53
     },
     {
       "title": "Kill Your Darlings: Your Network Edge Needs to Go",
       "url": "https://taggart-tech.com/edge/",
-      "score": 57
+      "score": 132
     },
     {
-      "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
-      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
-      "score": 82
+      "title": "Show HN: Polyhedron nets, rearrange and fold in SVG+JS",
+      "url": "https://erdos.dev/polyhedra/#cuboctahedron",
+      "score": 17
+    },
+    {
+      "title": "Gemini Agent",
+      "url": "https://gemini.google/overview/agent/",
+      "score": 558
     },
     {
       "title": "No home",
       "url": "https://ethanmarcotte.com/wrote/no-home/",
-      "score": 390
+      "score": 463
     },
     {
-      "title": "I got hacked and now treat local security with more care",
-      "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
-      "score": 249
+      "title": "Unauthorized access to the information system of France's Ministry of Finance",
+      "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+      "score": 250
     },
     {
       "title": "HashiCorp HCP Terraform is still down after the weekend",
       "url": "https://status.hashicorp.com",
-      "score": 602
+      "score": 654
+    },
+    {
+      "title": "I got hacked and now treat local security with more care",
+      "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+      "score": 333
     },
     {
       "title": "I cut GTA Online loading times by 70% (2021)",
       "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
-      "score": 318
-    },
-    {
-      "title": "Go talks catalog: Explore Go conference talks",
-      "url": "https://talks.antonz.org/",
-      "score": 21
-    },
-    {
-      "title": "Programmable Flow Protection: Filtering custom UDP traffic with verified C",
-      "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
-      "score": 11
-    },
-    {
-      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
-      "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
-      "score": 243
-    },
-    {
-      "title": "LLM Memory Calculator",
-      "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
-      "score": 90
+      "score": 367
     },
     {
       "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
       "url": "https://twitter.com/paulg/status/2132515722815316160",
-      "score": 147
-    },
-    {
-      "title": "Service Degradation on Microsoft 365",
-      "url": "https://status.cloud.microsoft/#2026-12-14",
-      "score": 281
-    },
-    {
-      "title": "Brazil's Nubank will provide an MCP server for AI agents",
-      "url": "https://nu-mcp.nubank.com.br/?lang=en",
-      "score": 29
+      "score": 212
     },
     {
       "title": "Permission received from Arm to keep running this site",
       "url": "https://arm.jonpalmisc.com/?date=20261214",
-      "score": 760
+      "score": 841
     },
     {
-      "title": "Simulating iOS and Android",
-      "url": "https://peachsim.com/why",
-      "score": 188
+      "title": "Puffin: A deterministic deflate re-compressor (for patching purposes)",
+      "url": "https://chromium.googlesource.com/chromium/src/third_party/puffin/",
+      "score": 6
+    },
+    {
+      "title": "Relativistic Ringworlds (2019)",
+      "url": "https://oikofuge.com/relativistic-ringworlds/",
+      "score": 23
+    },
+    {
+      "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+      "score": 116
+    },
+    {
+      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+      "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+      "score": 265
+    },
+    {
+      "title": "Haiku Activity and Contract Report, November 2026",
+      "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+      "score": 89
+    },
+    {
+      "title": "Beal's Conjecture Solved [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+      "score": 82
+    },
+    {
+      "title": "Service Degradation on Microsoft 365",
+      "url": "https://status.cloud.microsoft/#2026-12-14",
+      "score": 303
+    },
+    {
+      "title": "LLM Memory Calculator",
+      "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+      "score": 128
     },
     {
       "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
       "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
-      "score": 160
+      "score": 200
     },
     {
-      "title": "Show HN: Grad – open-source post-training stack for developers",
-      "url": "https://github.com/gradiated/grad",
-      "score": 183
+      "title": "Simulating iOS and Android",
+      "url": "https://peachsim.com/why",
+      "score": 231
     },
     {
-      "title": "360-JEPA: Latent Prediction Is All You Need (2026)",
-      "url": "https://deepcybo-physai.github.io/360-JEPA/",
-      "score": 52
-    },
-    {
-      "title": "A man who tastes 50 types of cheese a day",
-      "url": "https://www.bbc.com/news/articles/ckvg2zlezq97o",
-      "score": 36
+      "title": "Brazil's Nubank will provide an MCP server for AI agents",
+      "url": "https://nu-mcp.nubank.com.br/?lang=en",
+      "score": 66
     }
   ]
 }
