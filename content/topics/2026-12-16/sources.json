@@ -2,144 +2,149 @@
   "papers": [],
   "discussions": [
     {
+      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "score": 150
+    },
+    {
+      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+      "url": "https://cloud-lab-lovis.vercel.app",
+      "score": 80
+    },
+    {
       "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
       "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-      "score": 457
+      "score": 760
     },
     {
       "title": "Researcher releases iOS zero-day after no response from Apple",
       "url": "https://github.com/lostfnm/hotd0g",
-      "score": 1995
+      "score": 2272
     },
     {
-      "title": "OpenPilot 1.0",
-      "url": "https://blog.comma.ai/openpilot1.0/",
-      "score": 740
+      "title": "Pwned Rewind: Your Data Breach History in Review",
+      "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+      "score": 20
+    },
+    {
+      "title": "TrueVault (YC W14) Is Hiring an AE and a Customer Success Engineer",
+      "url": "https://www.ycombinator.com/companies/truevault",
+      "score": 1
     },
     {
       "title": "AI attack tools are making margin calls on tech debt",
       "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "score": 103
+      "score": 263
     },
     {
-      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-      "url": "https://www.health100.com/phr_privacy_policy",
-      "score": 360
+      "title": "Myths of Maths: The Golden Ratio",
+      "url": "https://plus.maths.org/myths-maths-golden-ratio",
+      "score": 54
+    },
+    {
+      "title": "OpenPilot 1.0",
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "score": 923
     },
     {
       "title": "Gemini Decision 2",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "score": 329
+      "score": 457
     },
     {
-      "title": "Way faster lossless compression with LLMs",
-      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-      "score": 89
+      "title": "North Korea behind 83% of global crypto theft in 2026, report says",
+      "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+      "score": 94
     },
     {
-      "title": "The 'magical' Shell history: Atuin",
-      "url": "https://swissmakers.ch/en/shell-history-atuin/",
-      "score": 22
-    },
-    {
-      "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "url": "https://openintelligence.foundation/protect-open-models/",
-      "score": 616
+      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "url": "https://www.health100.com/phr_privacy_policy",
+      "score": 375
     },
     {
       "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
       "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
-      "score": 22
+      "score": 131
     },
     {
-      "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
-      "url": "https://sparkyniner.github.io/undertone/",
-      "score": 13
+      "title": "I figured out how to handle cell phones in my classroom",
+      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+      "score": 396
     },
     {
-      "title": "Go Contributions in the LLM Era",
-      "url": "https://go.dev/blog/llm-era",
-      "score": 382
+      "title": "Want to avoid mosquito bites? Skip the beer and sleep alone",
+      "url": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/",
+      "score": 14
+    },
+    {
+      "title": "New Number Theory Results",
+      "url": "https://johncarlosbaez.wordpress.com/2026/12/13/new-number-theory-results/",
+      "score": 56
     },
     {
       "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
       "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
-      "score": 86
+      "score": 137
     },
     {
-      "title": "MacKenzie Scott donates $1B to Feeding America",
-      "url": "https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756",
-      "score": 87
+      "title": "Al Leong, 'Most Killed Man in Hollywood,' Dies at 74",
+      "url": "https://www.usatoday.com/story/entertainment/movies/2026/12/12/al-leong-lethal-weapon-death/93209494007/",
+      "score": 83
     },
     {
-      "title": "Reverse Engineering an USB mouse (2024)",
-      "url": "https://blog.lx862.com/blog/2024-05-13-reverse-engineering-a-mouse/",
-      "score": 25
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "score": 874
     },
     {
-      "title": "I Don't Want to Brag but I Solved Cell Phones in the Classroom",
-      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
-      "score": 44
+      "title": "Way faster lossless compression with LLMs",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "score": 146
     },
     {
-      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "url": "https://jo3-l.dev/posts/chonky-sdk/",
-      "score": 189
+      "title": "A one-instruction set computer (OISC)",
+      "url": "https://en.wikipedia.org/wiki/One-instruction_set_computer",
+      "score": 33
     },
     {
-      "title": "ZRuby: A Ruby Implementation in Zig",
-      "url": "https://github.com/tenderlove/zruby",
-      "score": 231
+      "title": "The 'magical' Shell history: Atuin",
+      "url": "https://swissmakers.ch/en/shell-history-atuin/",
+      "score": 66
+    },
+    {
+      "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+      "url": "https://sparkyniner.github.io/undertone/",
+      "score": 70
+    },
+    {
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "score": 453
     },
     {
       "title": "AI was cheap until we couldn't work without it",
       "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-      "score": 162
+      "score": 283
     },
     {
-      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
-      "url": "https://github.com/rfgplk/fibmalloc",
-      "score": 162
+      "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+      "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+      "score": 50
     },
     {
-      "title": "Statement on Blacklight Findings",
-      "url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
-      "score": 91
+      "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
+      "url": "https://github.com/yazinsai/localgpt",
+      "score": 22
     },
     {
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
-      "score": 94
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "score": 229
     },
     {
-      "title": "Why scientists can't recreate the sound of Stradivarius violins",
-      "url": "https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html",
-      "score": 97
-    },
-    {
-      "title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
-      "url": "https://github.com/cleett/amda",
-      "score": 142
-    },
-    {
-      "title": "I found a bird in Gaussian primes",
-      "url": "https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/",
-      "score": 77
-    },
-    {
-      "title": "Owl attacks persist outside Boston, despite capture of top suspect",
-      "url": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
-      "score": 166
-    },
-    {
-      "title": "Sprites 2",
-      "url": "https://docs.fly.io/sprites/sprites-2/overview",
-      "score": 126
-    },
-    {
-      "title": "Grow in the Dark",
-      "url": "https://ambrook.com/offrange/environment/grow-in-the-dark",
-      "score": 6
+      "title": "ZRuby: A Ruby Implementation in Zig",
+      "url": "https://github.com/tenderlove/zruby",
+      "score": 278
     }
   ]
 }
