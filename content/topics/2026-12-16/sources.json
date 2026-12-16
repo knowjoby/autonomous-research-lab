@@ -2,149 +2,154 @@
   "papers": [],
   "discussions": [
     {
-      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-      "score": 150
+      "title": "Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "score": 325
+    },
+    {
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "score": 231
+    },
+    {
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
+      "score": 165
+    },
+    {
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
+      "score": 188
+    },
+    {
+      "title": "Hebrew Wikipedia's Erasure of Palestinians",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869",
+      "score": 27
+    },
+    {
+      "title": "AI Undermines Decades of Research on Effective Problem Solving",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "score": 50
+    },
+    {
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "score": 274
+    },
+    {
+      "title": "Statular (YC S23) Is Hiring a Founding Engineer",
+      "url": "https://www.workatastartup.com/jobs/130698",
+      "score": 1
+    },
+    {
+      "title": "Decoupling the Unix Dynamic Linker from the C Library",
+      "url": "https://arxiv.org/abs/2612.23815",
+      "score": 144
+    },
+    {
+      "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+      "url": "https://blog.ui.com/article/introducing-unifi-remote",
+      "score": 205
     },
     {
       "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
       "url": "https://cloud-lab-lovis.vercel.app",
-      "score": 80
+      "score": 372
+    },
+    {
+      "title": "I Believe Anthropic Is Not Trustworthy",
+      "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
+      "score": 61
     },
     {
       "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
       "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-      "score": 760
+      "score": 950
     },
     {
-      "title": "Researcher releases iOS zero-day after no response from Apple",
-      "url": "https://github.com/lostfnm/hotd0g",
-      "score": 2272
+      "title": "OpenAI: Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming/",
+      "score": 68
     },
     {
-      "title": "Pwned Rewind: Your Data Breach History in Review",
-      "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
-      "score": 20
+      "title": "Wiki-numbers: Every number in English Wikipedia",
+      "url": "https://wiki-numbers.grahn.dev/#numbers=whole&where=prose,list,table,infobox,caption,other&what=year,other&how=bare,dashpair,isodate,slash,colon,glued,hyphenchain,ordinal,decade,percent,degree,prime,currency,negative",
+      "score": 38
     },
     {
-      "title": "TrueVault (YC W14) Is Hiring an AE and a Customer Success Engineer",
-      "url": "https://www.ycombinator.com/companies/truevault",
-      "score": 1
+      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "score": 51
     },
     {
       "title": "AI attack tools are making margin calls on tech debt",
       "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "score": 263
-    },
-    {
-      "title": "Myths of Maths: The Golden Ratio",
-      "url": "https://plus.maths.org/myths-maths-golden-ratio",
-      "score": 54
+      "score": 426
     },
     {
       "title": "OpenPilot 1.0",
       "url": "https://blog.comma.ai/openpilot1.0/",
-      "score": 923
+      "score": 1061
+    },
+    {
+      "title": "WD TrackFlex switches between conventional and shingled capacity levels",
+      "url": "https://www.blocksandfiles.com/disk/2026/12/08/wd-trackflex-switches-between-conventional-and-shingled-capacity-levels/5315256",
+      "score": 33
+    },
+    {
+      "title": "The visual culture of eating spaghetti",
+      "url": "https://www.europeana.eu/en/stories/the-visual-culture-of-eating-spaghetti",
+      "score": 8
+    },
+    {
+      "title": "Myths of Maths: The Golden Ratio",
+      "url": "https://plus.maths.org/myths-maths-golden-ratio",
+      "score": 181
+    },
+    {
+      "title": "Pwned Rewind: Your Data Breach History in Review",
+      "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+      "score": 96
     },
     {
       "title": "Gemini Decision 2",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "score": 457
+      "score": 573
     },
     {
-      "title": "North Korea behind 83% of global crypto theft in 2026, report says",
-      "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
-      "score": 94
-    },
-    {
-      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-      "url": "https://www.health100.com/phr_privacy_policy",
-      "score": 375
+      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+      "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+      "score": 77
     },
     {
       "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
       "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
-      "score": 131
+      "score": 229
     },
     {
-      "title": "I figured out how to handle cell phones in my classroom",
-      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
-      "score": 396
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "score": 2442
     },
     {
-      "title": "Want to avoid mosquito bites? Skip the beer and sleep alone",
-      "url": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/",
-      "score": 14
+      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "url": "https://www.health100.com/phr_privacy_policy",
+      "score": 398
+    },
+    {
+      "title": "Mapping my living room with a toy drone",
+      "url": "https://marlinski.org/2026/12/13/bumblebee-toy-drones-3d-mapping.html",
+      "score": 76
     },
     {
       "title": "New Number Theory Results",
       "url": "https://johncarlosbaez.wordpress.com/2026/12/13/new-number-theory-results/",
-      "score": 56
+      "score": 122
     },
     {
-      "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
-      "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
-      "score": 137
-    },
-    {
-      "title": "Al Leong, 'Most Killed Man in Hollywood,' Dies at 74",
-      "url": "https://www.usatoday.com/story/entertainment/movies/2026/12/12/al-leong-lethal-weapon-death/93209494007/",
-      "score": 83
-    },
-    {
-      "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "url": "https://openintelligence.foundation/protect-open-models/",
-      "score": 874
-    },
-    {
-      "title": "Way faster lossless compression with LLMs",
-      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-      "score": 146
-    },
-    {
-      "title": "A one-instruction set computer (OISC)",
-      "url": "https://en.wikipedia.org/wiki/One-instruction_set_computer",
-      "score": 33
-    },
-    {
-      "title": "The 'magical' Shell history: Atuin",
-      "url": "https://swissmakers.ch/en/shell-history-atuin/",
-      "score": 66
-    },
-    {
-      "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
-      "url": "https://sparkyniner.github.io/undertone/",
-      "score": 70
-    },
-    {
-      "title": "Go Contributions in the LLM Era",
-      "url": "https://go.dev/blog/llm-era",
-      "score": 453
-    },
-    {
-      "title": "AI was cheap until we couldn't work without it",
-      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-      "score": 283
-    },
-    {
-      "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
-      "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
-      "score": 50
-    },
-    {
-      "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
-      "url": "https://github.com/yazinsai/localgpt",
-      "score": 22
-    },
-    {
-      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "url": "https://jo3-l.dev/posts/chonky-sdk/",
-      "score": 229
-    },
-    {
-      "title": "ZRuby: A Ruby Implementation in Zig",
-      "url": "https://github.com/tenderlove/zruby",
-      "score": 278
+      "title": "North Korea behind 83% of global crypto theft in 2026, report says",
+      "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+      "score": 293
     }
   ]
 }
