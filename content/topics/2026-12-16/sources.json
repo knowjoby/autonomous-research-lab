@@ -2,134 +2,144 @@
   "papers": [],
   "discussions": [
     {
-      "title": "Researcher releases iOS zero-day after no response from Apple",
-      "url": "https://github.com/lostfnm/hotd0g",
-      "score": 1683
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "score": 457
     },
     {
-      "title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
-      "url": "https://www.health100.com/phr_privacy_policy",
-      "score": 274
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "score": 1995
     },
     {
       "title": "OpenPilot 1.0",
       "url": "https://blog.comma.ai/openpilot1.0/",
-      "score": 515
+      "score": 740
+    },
+    {
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "score": 103
+    },
+    {
+      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "url": "https://www.health100.com/phr_privacy_policy",
+      "score": 360
     },
     {
       "title": "Gemini Decision 2",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "score": 105
+      "score": 329
+    },
+    {
+      "title": "Way faster lossless compression with LLMs",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "score": 89
+    },
+    {
+      "title": "The 'magical' Shell history: Atuin",
+      "url": "https://swissmakers.ch/en/shell-history-atuin/",
+      "score": 22
+    },
+    {
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "score": 616
+    },
+    {
+      "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+      "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+      "score": 22
+    },
+    {
+      "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+      "url": "https://sparkyniner.github.io/undertone/",
+      "score": 13
     },
     {
       "title": "Go Contributions in the LLM Era",
       "url": "https://go.dev/blog/llm-era",
-      "score": 296
+      "score": 382
     },
     {
-      "title": "Historic England's Vanishing Archive",
-      "url": "https://www.sarsen.org/2026/09/historic-englands-photos-didnt-vanish.html",
-      "score": 34
+      "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+      "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
+      "score": 86
     },
     {
-      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
-      "url": "https://github.com/rfgplk/fibmalloc",
-      "score": 133
+      "title": "MacKenzie Scott donates $1B to Feeding America",
+      "url": "https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756",
+      "score": 87
+    },
+    {
+      "title": "Reverse Engineering an USB mouse (2024)",
+      "url": "https://blog.lx862.com/blog/2024-05-13-reverse-engineering-a-mouse/",
+      "score": 25
+    },
+    {
+      "title": "I Don't Want to Brag but I Solved Cell Phones in the Classroom",
+      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+      "score": 44
     },
     {
       "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
       "url": "https://jo3-l.dev/posts/chonky-sdk/",
-      "score": 158
-    },
-    {
-      "title": "Statement on Blacklight Findings",
-      "url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
-      "score": 38
+      "score": 189
     },
     {
       "title": "ZRuby: A Ruby Implementation in Zig",
       "url": "https://github.com/tenderlove/zruby",
-      "score": 190
+      "score": 231
     },
     {
-      "title": "I found a bird in Gaussian primes",
-      "url": "https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/",
-      "score": 62
+      "title": "AI was cheap until we couldn't work without it",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "score": 162
     },
     {
-      "title": "Cornell-born detector that sees atoms now on the market",
-      "url": "https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market",
-      "score": 35
+      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+      "url": "https://github.com/rfgplk/fibmalloc",
+      "score": 162
     },
     {
-      "title": "Principles of Loop Engineering",
-      "url": "https://jonathannen.com/principles-of-loop-engineering/",
-      "score": 512
+      "title": "Statement on Blacklight Findings",
+      "url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+      "score": 91
     },
     {
-      "title": "The Delian-Hyperborean Mythos (2023)",
-      "url": "https://storymaps.arcgis.com/stories/b946e7c8e0a94ba0b676168030527ea5",
-      "score": 8
-    },
-    {
-      "title": "Pwned Rewind",
-      "url": "https://rewind.haveibeenpwned.com/",
-      "score": 62
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "score": 94
     },
     {
       "title": "Why scientists can't recreate the sound of Stradivarius violins",
       "url": "https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html",
-      "score": 63
-    },
-    {
-      "title": "The case of the linear key: allkeysgenerator",
-      "url": "https://dram.page/p/allkeysgenerator-weak/",
-      "score": 4
-    },
-    {
-      "title": "This Weight Does Not Spark Joy",
-      "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
-      "score": 106
-    },
-    {
-      "title": "Owl attacks persist outside Boston, despite capture of top suspect",
-      "url": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
-      "score": 132
-    },
-    {
-      "title": "Windows testing 2 new sub system NtBasic and TrustedApp",
-      "url": "https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/",
-      "score": 53
-    },
-    {
-      "title": "Sprites 2",
-      "url": "https://docs.fly.io/sprites/sprites-2/overview",
-      "score": 101
+      "score": 97
     },
     {
       "title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
       "url": "https://github.com/cleett/amda",
-      "score": 70
+      "score": 142
     },
     {
-      "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
-      "url": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
-      "score": 167
+      "title": "I found a bird in Gaussian primes",
+      "url": "https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/",
+      "score": 77
     },
     {
-      "title": "Browser in the Agent API",
-      "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
-      "score": 88
+      "title": "Owl attacks persist outside Boston, despite capture of top suspect",
+      "url": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
+      "score": 166
     },
     {
-      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
-      "url": "https://arxiv.org/abs/2612.19018",
-      "score": 52
+      "title": "Sprites 2",
+      "url": "https://docs.fly.io/sprites/sprites-2/overview",
+      "score": 126
     },
     {
-      "title": "Kyber – An OSS in-database reactivity engine for live queries in Postgres",
-      "url": "https://kybersql.com/whitepaper",
-      "score": 53
+      "title": "Grow in the Dark",
+      "url": "https://ambrook.com/offrange/environment/grow-in-the-dark",
+      "score": 6
     }
   ]
 }
