@@ -4,142 +4,137 @@
     {
       "title": "The end of Anna's Archive",
       "url": "https://annas-archive.gl/",
-      "score": 2767
-    },
-    {
-      "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
-      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
-      "score": 100
+      "score": 3376
     },
     {
       "title": "Own Your Phone",
       "url": "https://www.ownyourphone.org/",
-      "score": 936
+      "score": 1347
+    },
+    {
+      "title": "2027 is prime year",
+      "url": "https://community.wolfram.com/t/2027-is-prime-year/28811",
+      "score": 143
     },
     {
       "title": "Linux privilege escalation on every kernel from v4.20",
       "url": "https://seclists.org/oss-sec/2026/q4/1214",
-      "score": 272
+      "score": 469
     },
     {
       "title": "Windscribe Is Leaving Canada",
       "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
-      "score": 269
+      "score": 508
     },
     {
-      "title": "FreeBSD 15.2 Release",
+      "title": "Typography of Neon Genesis Evangelion (2019)",
+      "url": "https://fontsinuse.com/uses/28760/neon-genesis-evangelion",
+      "score": 96
+    },
+    {
+      "title": "FreeBSD 15.2",
       "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
-      "score": 18
+      "score": 130
     },
     {
       "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
       "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
-      "score": 117
+      "score": 211
     },
     {
       "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
       "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-      "score": 400
+      "score": 492
     },
     {
       "title": "Show HN: I'm 80 and built a wisdom playground with AI",
       "url": "https://wisdomtable.ai/",
-      "score": 221
-    },
-    {
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "score": 280
+      "score": 338
     },
     {
       "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
       "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
-      "score": 318
-    },
-    {
-      "title": "Pixel Art for an Incompetent Artist",
-      "url": "https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/",
-      "score": 69
+      "score": 380
     },
     {
       "title": "Upcoming Critical PHP Security Release",
       "url": "https://www.php.net/archive/2026.php",
-      "score": 197
+      "score": 302
+    },
+    {
+      "title": "Bach and the Musical Möbius Strip",
+      "url": "https://plus.maths.org/topology-music-m-bius-strip",
+      "score": 32
     },
     {
       "title": "AI undermines decades of research on effective problem solving",
       "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-      "score": 441
+      "score": 530
+    },
+    {
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "score": 326
     },
     {
       "title": "Micron and Apple expand partnership with American-made memory",
       "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-      "score": 458
-    },
-    {
-      "title": "One of the Largest Crab Aggregations Ever Recorded [video]",
-      "url": "https://www.youtube.com/watch?v=LrsSWNXLFyc",
-      "score": 62
-    },
-    {
-      "title": "A woman buried in France 23k years ago carried Siberian DNA",
-      "url": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
-      "score": 49
+      "score": 488
     },
     {
       "title": "Opensky – Open-source alternative to OpenAI Skydive",
       "url": "https://github.com/saadkamal/opensky",
-      "score": 479
+      "score": 534
+    },
+    {
+      "title": "A woman buried in France 23k years ago carried Siberian DNA",
+      "url": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
+      "score": 97
+    },
+    {
+      "title": "A place to find type samples from non-Latin scripts",
+      "url": "https://www.w3.org/International/type-samples/",
+      "score": 5
     },
     {
       "title": "Muse Ember 1.1",
       "url": "https://dev.meta.ai/models/muse-ember",
-      "score": 165
+      "score": 196
     },
     {
       "title": "Allstate has been attacked almost continuously by AI tools",
       "url": "https://www.allstate.com/serviceupdate",
-      "score": 472
+      "score": 509
     },
     {
-      "title": "Xorg-Server 26.1.0",
-      "url": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
-      "score": 159
-    },
-    {
-      "title": "CU scientists discover first new land mammal from the US in 8 decades",
-      "url": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
-      "score": 66
+      "title": "Our buildings have grown uglier",
+      "url": "https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture",
+      "score": 80
     },
     {
       "title": "What's using all my System Data on iOS?",
       "url": "https://sebastian.io/blog/tracking-ios-storage-system-data",
-      "score": 164
+      "score": 238
     },
     {
-      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-      "score": 146
+      "title": "An Olive Harvest in England",
+      "url": "https://www.ft.com/content/534dc788-c4c5-4c9e-955c-afc022a756f9",
+      "score": 12
     },
     {
-      "title": "Rilke in Spain and the Spirit World",
-      "url": "https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world/",
-      "score": 24
+      "title": "Map a drifting tape tempo onto the REAPER grid",
+      "url": "https://frogwizard.bearblog.dev/reaper-tape-tempo-map/",
+      "score": 5
+    },
+    {
+      "title": "The case of the bug that caused network cards to catch fire",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/",
+      "score": 14
     },
     {
       "title": "Gemini Titanium",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "score": 672
-    },
-    {
-      "title": "SDR32 – A Modern RTL-SDR Alternative",
-      "url": "https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative",
-      "score": 156
-    },
-    {
-      "title": "What Is Entropy? A Measure of Just How Little We Know",
-      "url": "https://www.quantamagazine.org/what-is-entropy-a-measure-of-just-how-little-we-really-know-20241213/",
-      "score": 78
+      "score": 713
     }
   ]
 }
