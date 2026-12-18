@@ -2,64 +2,114 @@
   "papers": [],
   "discussions": [
     {
-      "title": "Mistral 5 Nano and Flash",
-      "url": "https://mistral.ai/news/mistral-5/",
-      "score": 869
+      "title": "The Hacker News community in your city",
+      "url": "https://meet.hn",
+      "score": 73
     },
     {
-      "title": "Keycloak authentication bypass/account takeover vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-      "score": 240
+      "title": "Mistral 5 Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "score": 1171
     },
     {
       "title": "Bill C-22's passage is a generational mistake",
       "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-      "score": 1207
+      "score": 1407
+    },
+    {
+      "title": "Gmail \"Send as\" for third-party accounts is staying",
+      "url": "https://support.google.com/mail/answer/17101213?hl=en",
+      "score": 192
+    },
+    {
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "url": "https://github.com/web-casa/divemakeup",
+      "score": 11
     },
     {
       "title": "Goodbye Electron: Native desktop and web on Rune",
       "url": "https://opencode.ai/changelog/v2.6.0",
-      "score": 779
+      "score": 886
     },
     {
-      "title": "1Password autofill leaked name, email and partial card numbers",
-      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-      "score": 284
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "score": 328
     },
     {
-      "title": "Claude Conjectures",
-      "url": "https://www.anthropic.com/conjectures",
-      "score": 447
-    },
-    {
-      "title": "Pangram Bounty Claimed",
-      "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
-      "score": 123
-    },
-    {
-      "title": "Magnolia, a free post-quantum CA operated in Europe",
-      "url": "https://blog.magnolia-ca.eu/hello/",
-      "score": 116
+      "title": "Mathocalypse Tracker",
+      "url": "https://defensesindepth.bio/mathocalypse-tracker/",
+      "score": 118
     },
     {
       "title": "Internet Friends",
       "url": "https://xkcd.com/3338/",
-      "score": 1676
+      "score": 2395
     },
     {
-      "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
-      "url": "https://github.com/FedNazar/KittenRed",
-      "score": 26
+      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "url": "https://arxiv.org/abs/2612.26424",
+      "score": 41
     },
     {
-      "title": "Google Search now forcing login after 30 results",
-      "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
-      "score": 329
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "score": 409
+    },
+    {
+      "title": "Magnolia, a free post-quantum CA operated in Europe",
+      "url": "https://blog.magnolia-ca.eu/hello/",
+      "score": 233
+    },
+    {
+      "title": "Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "score": 553
     },
     {
       "title": "Unshredding the Epstein Files",
       "url": "https://thijs.net/posts/epstein-files-unshredded",
-      "score": 357
+      "score": 555
+    },
+    {
+      "title": "Π1: Expanding the Horizon of Physical Autonomy",
+      "url": "https://www.pi.website/blog/pi1",
+      "score": 85
+    },
+    {
+      "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
+      "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
+      "score": 326
+    },
+    {
+      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+      "url": "https://www.gr.inc/releases/relic",
+      "score": 13
+    },
+    {
+      "title": "GCC, Clang and Rust string sorting is quadratically slow",
+      "url": "https://github.com/tczajka/slow-sort",
+      "score": 26
+    },
+    {
+      "title": "BX3D Engine for NES",
+      "url": "https://www.bxfoundry.com/bx3d/",
+      "score": 159
+    },
+    {
+      "title": "Google Search now forcing login after 30 results",
+      "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+      "score": 444
+    },
+    {
+      "title": "Own Your Phone",
+      "url": "https://www.ownyourphone.org/",
+      "score": 1784
+    },
+    {
+      "title": "Reflections on xkcd's “Internet Friends”",
+      "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+      "score": 502
     },
     {
       "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
@@ -67,79 +117,34 @@
       "score": 1
     },
     {
-      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
-      "url": "https://lukstei.com/dsh-plugins/",
-      "score": 22
+      "title": "Evolving a Coding Font for Astigmatism",
+      "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
+      "score": 212
     },
     {
-      "title": "UK House of Lords to be replaced with elected Senate",
-      "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
-      "score": 236
-    },
-    {
-      "title": "BX3D Engine for NES",
-      "url": "https://www.bxfoundry.com/bx3d/",
-      "score": 87
-    },
-    {
-      "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
-      "url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides",
-      "score": 91
+      "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+      "url": "https://github.com/FedNazar/KittenRed",
+      "score": 65
     },
     {
       "title": "Mojo v1.3.0",
       "url": "https://mojolang.org/releases/v1.3.0/",
-      "score": 94
+      "score": 127
     },
     {
-      "title": "Go 1.28 Release Candidate is released",
-      "url": "https://go.dev/doc/go1.28",
-      "score": 162
+      "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
+      "url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides",
+      "score": 124
     },
     {
-      "title": "Evolving a Coding Font for Astigmatism",
-      "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
-      "score": 158
-    },
-    {
-      "title": "Elliptic Curve Discrete Logs in L[1/2, 3.4=>2]",
-      "url": "https://hexagonmath.org/2612.03048v1",
-      "score": 87
+      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+      "url": "https://whiteboard.build/",
+      "score": 47
     },
     {
       "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
       "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
-      "score": 219
-    },
-    {
-      "title": "Reflections on xkcd's “Internet Friends”",
-      "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
-      "score": 402
-    },
-    {
-      "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
-      "url": "https://openii.gs/",
-      "score": 44
-    },
-    {
-      "title": "Own Your Phone",
-      "url": "https://www.ownyourphone.org/",
-      "score": 1732
-    },
-    {
-      "title": "USB Lidar",
-      "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
-      "score": 179
-    },
-    {
-      "title": "Pixel art for an incompetent artist",
-      "url": "https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/",
-      "score": 204
-    },
-    {
-      "title": "Running Out of Inmates? Cohort Nonreplacement and the End of Mass Incarceration",
-      "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-criminol-022222-034050",
-      "score": 18
+      "score": 235
     }
   ]
 }
