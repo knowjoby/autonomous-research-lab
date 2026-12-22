@@ -2,129 +2,129 @@
   "papers": [],
   "discussions": [
     {
-      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "score": 797
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "score": 517
     },
     {
-      "title": "\"I can't give you that tokenizer\"",
-      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-      "score": 2269
+      "title": "Claude Opus 5.6 requires data retention by default",
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "score": 217
+    },
+    {
+      "title": "Endometriosis: A Cancer-Like Phenomenon",
+      "url": "https://www.intechopen.com/chapters/1241764",
+      "score": 328
+    },
+    {
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "score": 1469
+    },
+    {
+      "title": "Bosch launches official heat pump APIs for local and remote access",
+      "url": "https://developer.bosch-homecomfortgroup.com/",
+      "score": 326
+    },
+    {
+      "title": "Linux on Apple Silicon M1-M6",
+      "url": "https://aurorasilicon.org/",
+      "score": 489
+    },
+    {
+      "title": "I Audited Rattle, Anthropic's New Language: 70% Open Source, 6% New Code",
+      "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+      "score": 10
+    },
+    {
+      "title": "Ruby 4.1 Is the Most Memory Efficient Version of Ruby",
+      "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
+      "score": 114
+    },
+    {
+      "title": "W3C Security incident of 19–20 December 2026",
+      "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/",
+      "score": 36
     },
     {
       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
       "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-      "score": 774
+      "score": 1104
+    },
+    {
+      "title": "OpenWrt 25.12.7 fixes critical vulnerability",
+      "url": "https://lwn.net/Articles/1115634/",
+      "score": 99
     },
     {
       "title": "Kimi K3.2 Flash",
       "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-      "score": 675
+      "score": 861
     },
     {
-      "title": "Opus 5.6 and Sonnet 5.6",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "score": 1202
+      "title": "Show HN: Native macOS Immich App",
+      "url": "https://semblense.ricobeck.de",
+      "score": 35
+    },
+    {
+      "title": "Quantifier Elimination",
+      "url": "https://www.strandmark.net/noquant.html",
+      "score": 44
     },
     {
       "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
       "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "score": 512
+      "score": 686
     },
     {
       "title": "Simulated Violin",
       "url": "https://www.virtu.is/p/simulated-violin",
-      "score": 35
+      "score": 177
     },
     {
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "url": "https://commontraces.org/",
-      "score": 798
+      "title": "\"I can't give you that tokenizer\"",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "score": 2712
+    },
+    {
+      "title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
+      "url": "https://apollo.rokas.dev/",
+      "score": 37
+    },
+    {
+      "title": "Daniel64/lspf: Linux version of the IBM mainframe z/OS ISPF Dialogue Manager",
+      "url": "https://github.com/daniel64/lspf",
+      "score": 11
     },
     {
       "title": "A simple shot shows promise to reverse osteoarthritis within weeks",
       "url": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks",
-      "score": 97
+      "score": 236
+    },
+    {
+      "title": "A Language Model Built by Hand",
+      "url": "https://www.vals.ai/research/hand-built-language-model",
+      "score": 78
+    },
+    {
+      "title": "The Sword Polisher Who Chooses Not to Finish",
+      "url": "https://masters.bespoke-discovery.com/interviews/the-sword-polisher-who-chooses-not-to-finish",
+      "score": 54
     },
     {
       "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
       "url": "https://sparcero.com/apis/eu-uk-exchanges/",
-      "score": 207
-    },
-    {
-      "title": "I'm in Love with the Logo",
-      "url": "https://hitogata.neocities.org/Logo",
-      "score": 44
-    },
-    {
-      "title": "ASML Statement on Match Act",
-      "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
-      "score": 133
-    },
-    {
-      "title": "Pi Roam",
-      "url": "https://pi.dev/roam",
-      "score": 850
-    },
-    {
-      "title": "Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly",
-      "url": "http://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html",
-      "score": 4
-    },
-    {
-      "title": "Google Antigravity on Android and iOS",
-      "url": "https://antigravity.google/blog/antigravity-mobile/",
-      "score": 496
-    },
-    {
-      "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
-      "url": "https://mesmer.tools/free-tools/tts-generator",
-      "score": 183
-    },
-    {
-      "title": "Apple Container (2025)",
-      "url": "https://github.com/apple/container",
-      "score": 228
-    },
-    {
-      "title": "A map of almost 40k places in the US that have been renamed",
-      "url": "https://www.beautifulpublicdata.com/places-renamed/",
-      "score": 30
-    },
-    {
-      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-      "url": "https://github.com/day50-dev/unrefuse",
-      "score": 91
-    },
-    {
-      "title": "Unofficial My Dacia (Renault) API – auth flow, 96 endpoint templates, CLI",
-      "url": "https://github.com/AdamBoulton/dacia-api",
-      "score": 17
+      "score": 301
     },
     {
       "title": "A Little Gift: Inboxctl",
       "url": "https://xlii.space/eng/little-gift-inboxctl/",
-      "score": 20
+      "score": 99
     },
     {
-      "title": "Vending-Bench 3",
-      "url": "https://andonlabs.com/evals/vending-bench-3",
-      "score": 158
-    },
-    {
-      "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
-      "url": "https://twitter.com/littmath/status/2135122318204526837",
-      "score": 620
-    },
-    {
-      "title": "From Modern Alchemy to a New Renaissance – MCC (1986) [pdf]",
-      "url": "https://bucket.colo.to/mcc.pdf",
-      "score": 10
-    },
-    {
-      "title": "Radiance Sweeping – Building Real-Time Global Illumination",
-      "url": "https://jason.today/radiance-sweeping-post",
-      "score": 53
+      "title": "A map of almost 40k places in the US that have been renamed",
+      "url": "https://www.beautifulpublicdata.com/places-renamed/",
+      "score": 79
     }
   ]
 }
