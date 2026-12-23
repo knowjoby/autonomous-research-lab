@@ -2,139 +2,129 @@
   "papers": [],
   "discussions": [
     {
+      "title": "Moonshot Kimi 3.2 Flash",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "score": 217
+    },
+    {
+      "title": "Are We Starting to Talk Like Chatbots?",
+      "url": "https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html",
+      "score": 28
+    },
+    {
       "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
       "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-      "score": 55
+      "score": 230
     },
     {
-      "title": "Starship Caught",
-      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-      "score": 1317
+      "title": "The PhD System in Mathematics",
+      "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
+      "score": 52
     },
     {
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "url": "https://mistral.ai/news/mistral-discovery/",
-      "score": 1421
+      "title": "Baldur's Gate II",
+      "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+      "score": 120
     },
     {
-      "title": "OpenRouter Introduces \"Verified ZDR\"",
+      "title": "Microsoft's 1.4B Buildings",
+      "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+      "score": 87
+    },
+    {
+      "title": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
+      "url": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
+      "score": 7
+    },
+    {
+      "title": "Using GitHub from IPv6-only hosts",
+      "url": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
+      "score": 86
+    },
+    {
+      "title": "Verified ZDR",
       "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
-      "score": 426
+      "score": 494
     },
     {
       "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
       "url": "https://mistral.ai/pricing/",
-      "score": 236
-    },
-    {
-      "title": "New York governor vetoes threat to the open web",
-      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
-      "score": 392
-    },
-    {
-      "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
-      "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
-      "score": 25
-    },
-    {
-      "title": "The bitter lesson is still upon us",
-      "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
-      "score": 56
-    },
-    {
-      "title": "We're probably looking at the end of running \"stable versions\"",
-      "url": "https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore",
-      "score": 36
-    },
-    {
-      "title": "Clint Eastwood has died",
-      "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-      "score": 462
+      "score": 352
     },
     {
       "title": "Google got Gemini back to the frontier",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-      "score": 352
+      "score": 442
     },
     {
-      "title": "Tiny Hat Linux – the new distro for old computers",
-      "url": "https://github.com/xyproto/tinyhat",
-      "score": 60
+      "title": "Merkle Trees: One Key for Many Signatures (Hash-based signatures, part 2)",
+      "url": "https://upcoder.com/24/merkle-trees-one-key-for-many-signatures/",
+      "score": 18
     },
     {
-      "title": "WLBR is born: help us fund GIMP",
-      "url": "https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/",
+      "title": "Targeted model compression leads to compute multipliers",
+      "url": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
+      "score": 64
+    },
+    {
+      "title": "Show HN: Random Earth – Spin the globe and zoom in on a random place on Earth",
+      "url": "https://random.earth/",
+      "score": 38
+    },
+    {
+      "title": "Starship Caught",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "score": 1549
+    },
+    {
+      "title": "Happy Birthday, London Underground",
+      "url": "https://plus.maths.org/happy-birthday-london-underground",
+      "score": 57
+    },
+    {
+      "title": "The bitter lesson is still upon us",
+      "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+      "score": 212
+    },
+    {
+      "title": "WebAssembly components define a canonical ABI for cross-language values",
+      "url": "https://github.com/WebAssembly/component-model/blob/main/design/mvp/CanonicalABI.md",
       "score": 52
     },
     {
-      "title": "A woman who mapped the moon",
-      "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
-      "score": 88
+      "title": "Show HN: Rarewords – How rare is your voacbulary?",
+      "url": "https://pzlgames.com/games/rarewords/",
+      "score": 33
     },
     {
-      "title": "I love you, William Morris",
-      "url": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris",
-      "score": 50
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "score": 1514
     },
     {
       "title": "The Blood programming language",
       "url": "https://github.com/anomalyco/blood",
-      "score": 420
+      "score": 520
     },
     {
-      "title": "Can decoding dog DNA explain how genes influence personality?",
-      "url": "https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality",
-      "score": 18
+      "title": "Clint Eastwood has died",
+      "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+      "score": 773
     },
     {
-      "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
-      "url": "https://tellviolet.com/",
-      "score": 112
+      "title": "A woman who mapped the moon",
+      "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+      "score": 140
     },
     {
-      "title": "Andreessen Horowitz has invested in 'nudify' apps and sex chatbots",
-      "url": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03",
-      "score": 22
+      "title": "How the Clipboard Works (2022)",
+      "url": "https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/",
+      "score": 10
     },
     {
-      "title": "The Aurora Beta is here",
-      "url": "https://aurorasilicon.org/blog/aurora-beta/",
-      "score": 12
-    },
-    {
-      "title": "BOOX Picco",
-      "url": "https://shop.boox.com/products/picco",
-      "score": 110
-    },
-    {
-      "title": "Next.js now supports Go route handlers",
-      "url": "https://nextjs.org/docs/app/api-reference/file-conventions/route-go",
-      "score": 37
-    },
-    {
-      "title": "A reconstruction of the 1980s \"Rekursiv\" object-oriented computer, in FPGA",
-      "url": "https://github.com/rdaum/rekursiv",
-      "score": 26
-    },
-    {
-      "title": "Anthropic's Crypto-Notes",
-      "url": "https://github.com/anthropics/crypto-notes",
-      "score": 190
-    },
-    {
-      "title": "JP Morgan AI Tracker report [pdf]",
-      "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf",
-      "score": 5
-    },
-    {
-      "title": "Forgejo source repository compromised by disgruntled contributor",
-      "url": "https://social.anoxinon.de/@Codeberg/117831508891479730",
-      "score": 72
-    },
-    {
-      "title": "What made Bell Labs special? (2012) [pdf]",
-      "url": "https://sites.stat.columbia.edu/gelman/research/published/bell.pdf",
-      "score": 59
+      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "score": 155
     }
   ]
 }
