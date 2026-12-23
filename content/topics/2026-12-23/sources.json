@@ -1,0 +1,140 @@
+{
+  "papers": [],
+  "discussions": [
+    {
+      "title": "Starship Caught",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "score": 876
+    },
+    {
+      "title": "OpenRouter Introduces \"Verified ZDR\"",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "score": 308
+    },
+    {
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "score": 1246
+    },
+    {
+      "title": "I do not consent to be governed by AI corporations",
+      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+      "score": 314
+    },
+    {
+      "title": "New York governor vetoes threat to the open web",
+      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+      "score": 248
+    },
+    {
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "url": "https://mistral.ai/pricing/",
+      "score": 95
+    },
+    {
+      "title": "Google got Gemini back to the frontier",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "score": 201
+    },
+    {
+      "title": "The Blood programming language",
+      "url": "https://github.com/anomalyco/blood",
+      "score": 267
+    },
+    {
+      "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
+      "url": "https://tellviolet.com/",
+      "score": 44
+    },
+    {
+      "title": "Linux on Apple Silicon M1-M6",
+      "url": "https://aurorasilicon.org/",
+      "score": 716
+    },
+    {
+      "title": "A woman who mapped the moon",
+      "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+      "score": 9
+    },
+    {
+      "title": "An update on OpenAI's approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update/",
+      "score": 32
+    },
+    {
+      "title": "Anthropic's Crypto-Notes",
+      "url": "https://github.com/anthropics/crypto-notes",
+      "score": 137
+    },
+    {
+      "title": "I love you, William Morris",
+      "url": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris",
+      "score": 7
+    },
+    {
+      "title": "Endometriosis: A cancer-like phenomenon",
+      "url": "https://www.intechopen.com/chapters/1241764",
+      "score": 479
+    },
+    {
+      "title": "My challenge to everyone making TLA+ model checkers",
+      "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
+      "score": 73
+    },
+    {
+      "title": "Melbourne, One Tram Stop at a Time",
+      "url": "https://teddyaryono.dev/melbourne-one-tram-stop-at-a-time/",
+      "score": 34
+    },
+    {
+      "title": "Forgejo source repository compromised by disgruntled contributor",
+      "url": "https://social.anoxinon.de/@Codeberg/117831508891479730",
+      "score": 22
+    },
+    {
+      "title": "Insectothopter, a tiny robot from the 70s by the CIA",
+      "url": "https://www.cia.gov/legacy/museum/artifact/insectothopter/",
+      "score": 15
+    },
+    {
+      "title": "Bike Around NYC",
+      "url": "https://bikenyc.netlify.app/",
+      "score": 132
+    },
+    {
+      "title": "Bosch launches official heat pump APIs for local and remote access",
+      "url": "https://developer.bosch-homecomfortgroup.com/",
+      "score": 454
+    },
+    {
+      "title": "BOOX Picco",
+      "url": "https://shop.boox.com/products/picco",
+      "score": 45
+    },
+    {
+      "title": "Post-Millennium Problems",
+      "url": "https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/",
+      "score": 30
+    },
+    {
+      "title": "Making AI represent knowledge more accurately using less space",
+      "url": "https://arxiv.org/abs/2612.32595",
+      "score": 44
+    },
+    {
+      "title": "Show HN: BreadPilot Update v0.6.1 – 3D electronics lab for Pico and Arduino Uno",
+      "url": "https://github.com/Prestical/BreadPilot",
+      "score": 10
+    },
+    {
+      "title": "You probably want to train your own decision model",
+      "url": "https://www.gradiated.com/library/train-your-own-decision-model/",
+      "score": 151
+    },
+    {
+      "title": "BookedOS: Community Driven Android E-Ink Experience",
+      "url": "https://bookedos.dev/",
+      "score": 40
+    }
+  ]
+}
