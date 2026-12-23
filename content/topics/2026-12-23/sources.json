@@ -2,129 +2,129 @@
   "papers": [],
   "discussions": [
     {
+      "title": "Shellvetica",
+      "url": "https://eieio.games/shellvetica/",
+      "score": 197
+    },
+    {
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "score": 99
+    },
+    {
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "score": 223
+    },
+    {
+      "title": "OSS Scanner: Early results and updates",
+      "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+      "score": 27
+    },
+    {
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "score": 438
+    },
+    {
+      "title": "Inference Engineering for Decision Models",
+      "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+      "score": 6
+    },
+    {
+      "title": "Undocumented Hacker News Features",
+      "url": "https://github.com/minimaxir/hacker-news-undocumented",
+      "score": 385
+    },
+    {
+      "title": "The UK Web Archive: continuing our work behind the scenes",
+      "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+      "score": 87
+    },
+    {
       "title": "Moonshot Kimi 3.2 Flash",
       "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-      "score": 217
+      "score": 381
     },
     {
-      "title": "Are We Starting to Talk Like Chatbots?",
-      "url": "https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html",
-      "score": 28
+      "title": "Companies Race to Make Their Cochlear Implants Invisible",
+      "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+      "score": 74
     },
     {
-      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-      "score": 230
+      "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+      "url": "https://yle.fi/a/74-20263893",
+      "score": 136
     },
     {
-      "title": "The PhD System in Mathematics",
-      "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
-      "score": 52
+      "title": "C Appreciation: Curl",
+      "url": "https://aartaka.me/curl.html",
+      "score": 90
     },
     {
       "title": "Baldur's Gate II",
       "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
-      "score": 120
+      "score": 261
+    },
+    {
+      "title": "The vet who bought a field near Mantua and turned it into a haven for waterbirds",
+      "url": "https://www.repubblica.it/en/europe/people/2026/12/22/news/mantua_veterinarian_creates_valle_limosa_waterbird_sanctuary-425815685/",
+      "score": 33
+    },
+    {
+      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+      "score": 317
+    },
+    {
+      "title": "Finding Shakespeare in a Haystack",
+      "url": "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack",
+      "score": 56
+    },
+    {
+      "title": "Learn You Galois Fields for Great Good",
+      "url": "https://xorvoid.com/galois_fields_for_great_good_00.html",
+      "score": 114
+    },
+    {
+      "title": "Rust Tokio Mutex vs. Std Mutex",
+      "url": "https://pdiffley.dev/blog/rust_tokio_vs_std_mutex",
+      "score": 66
+    },
+    {
+      "title": "Calgary Compression Challenge",
+      "url": "https://mattmahoney.net/dc/calgary.html",
+      "score": 32
+    },
+    {
+      "title": "The Economics of Shitposting",
+      "url": "https://artificialconfidence.com/p/the-economics-of-shitposting",
+      "score": 14
+    },
+    {
+      "title": "Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js",
+      "url": "https://sunfield.dev/alexandria",
+      "score": 29
     },
     {
       "title": "Microsoft's 1.4B Buildings",
       "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
-      "score": 87
+      "score": 172
     },
     {
-      "title": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
-      "url": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
-      "score": 7
+      "title": "The Langlands Lab",
+      "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
+      "score": 136
+    },
+    {
+      "title": "GLM-5.4 Weights Released",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "score": 268
     },
     {
       "title": "Using GitHub from IPv6-only hosts",
       "url": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
-      "score": 86
-    },
-    {
-      "title": "Verified ZDR",
-      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
-      "score": 494
-    },
-    {
-      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-      "url": "https://mistral.ai/pricing/",
-      "score": 352
-    },
-    {
-      "title": "Google got Gemini back to the frontier",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-      "score": 442
-    },
-    {
-      "title": "Merkle Trees: One Key for Many Signatures (Hash-based signatures, part 2)",
-      "url": "https://upcoder.com/24/merkle-trees-one-key-for-many-signatures/",
-      "score": 18
-    },
-    {
-      "title": "Targeted model compression leads to compute multipliers",
-      "url": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
-      "score": 64
-    },
-    {
-      "title": "Show HN: Random Earth – Spin the globe and zoom in on a random place on Earth",
-      "url": "https://random.earth/",
-      "score": 38
-    },
-    {
-      "title": "Starship Caught",
-      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-      "score": 1549
-    },
-    {
-      "title": "Happy Birthday, London Underground",
-      "url": "https://plus.maths.org/happy-birthday-london-underground",
-      "score": 57
-    },
-    {
-      "title": "The bitter lesson is still upon us",
-      "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
-      "score": 212
-    },
-    {
-      "title": "WebAssembly components define a canonical ABI for cross-language values",
-      "url": "https://github.com/WebAssembly/component-model/blob/main/design/mvp/CanonicalABI.md",
-      "score": 52
-    },
-    {
-      "title": "Show HN: Rarewords – How rare is your voacbulary?",
-      "url": "https://pzlgames.com/games/rarewords/",
-      "score": 33
-    },
-    {
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "url": "https://mistral.ai/news/mistral-discovery/",
-      "score": 1514
-    },
-    {
-      "title": "The Blood programming language",
-      "url": "https://github.com/anomalyco/blood",
-      "score": 520
-    },
-    {
-      "title": "Clint Eastwood has died",
-      "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-      "score": 773
-    },
-    {
-      "title": "A woman who mapped the moon",
-      "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
-      "score": 140
-    },
-    {
-      "title": "How the Clipboard Works (2022)",
-      "url": "https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/",
-      "score": 10
-    },
-    {
-      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-      "score": 155
+      "score": 153
     }
   ]
 }
