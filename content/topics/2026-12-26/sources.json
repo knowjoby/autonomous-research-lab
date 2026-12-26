@@ -4,142 +4,142 @@
     {
       "title": "Freenet 1.0",
       "url": "https://freenet.org/about/news/freenet-1-0/",
-      "score": 623
+      "score": 917
     },
     {
-      "title": "150 Years of the Telephone",
-      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
-      "score": 29
-    },
-    {
-      "title": "Inference Cooperative",
-      "url": "https://docs.inference.coop/",
-      "score": 269
-    },
-    {
-      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-      "score": 96
-    },
-    {
-      "title": "I Built a Ruby Compiler",
-      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-      "score": 77
-    },
-    {
-      "title": "World's largest telescope dome perform its first half-turn",
-      "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
-      "score": 58
-    },
-    {
-      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "url": "https://github.com/daedlock/hyperbox",
-      "score": 89
-    },
-    {
-      "title": "Post-Millennium Problem 1",
-      "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
-      "score": 88
+      "title": "Thin NbP wires outperform copper in computer chips",
+      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "score": 51
     },
     {
       "title": "End of an Era",
       "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-      "score": 92
+      "score": 204
     },
     {
-      "title": "Challenging projects every programmer should try (2019)",
-      "url": "https://austinhenley.com/blog/challengingprojects.html",
-      "score": 109
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
+      "score": 334
     },
     {
-      "title": "The Teletext Museum",
-      "url": "https://teletext.mb21.co.uk/",
-      "score": 46
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "score": 154
     },
     {
-      "title": "The Grug Brained Developer (2022)",
-      "url": "https://grugbrain.dev/",
-      "score": 560
+      "title": "Goodbye, Indie Hacking",
+      "url": "https://www.coryzue.com/writing/the-end-of-an-era/",
+      "score": 53
     },
     {
-      "title": "Found a backdoor on my NixOS laptop",
-      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-      "score": 500
+      "title": "150 Years of the Telephone",
+      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+      "score": 80
     },
     {
-      "title": "Recreation of the EIM-1 wedding alignment incident",
-      "url": "https://heartofthelake.art/",
-      "score": 31
+      "title": "In-browser STM32 bare metal Arduino-like IDE",
+      "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+      "score": 28
     },
     {
       "title": "A proposal for a new KDE design system",
       "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
-      "score": 88
+      "score": 148
     },
     {
-      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
-      "url": "https://github.com/italianconcerto/roguelm",
-      "score": 59
+      "title": "The Grug Brained Developer (2022)",
+      "url": "https://grugbrain.dev/",
+      "score": 620
     },
     {
-      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-      "score": 159
+      "title": "World's largest telescope dome perform its first half-turn",
+      "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+      "score": 108
     },
     {
-      "title": "Why does England have green belts?",
-      "url": "https://worksinprogress.co/issue/why-does-england-have-green-belts/",
-      "score": 34
+      "title": "FTLC is a _fast_ C and C++ compiler",
+      "url": "https://github.com/rysana-os/ftlc",
+      "score": 12
     },
     {
-      "title": "Hy4.1 Flash",
-      "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
-      "score": 93
+      "title": "I Built a Ruby Compiler",
+      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "score": 124
     },
     {
-      "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
-      "url": "https://rejigged.app/",
-      "score": 62
-    },
-    {
-      "title": "Leonard Bernstein – What is a Melody? [video]",
-      "url": "https://www.youtube.com/watch?v=rytQgMhjh5I",
-      "score": 33
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "url": "https://github.com/daedlock/hyperbox",
+      "score": 151
     },
     {
       "title": "C-Portify: USB-B to USB-C conversion kit",
       "url": "https://github.com/1c3d1v3r/C-Portify",
-      "score": 107
+      "score": 179
+    },
+    {
+      "title": "Challenging projects every programmer should try (2019)",
+      "url": "https://austinhenley.com/blog/challengingprojects.html",
+      "score": 160
+    },
+    {
+      "title": "Leonard Bernstein – What is a Melody? [video]",
+      "url": "https://www.youtube.com/watch?v=rytQgMhjh5I",
+      "score": 94
+    },
+    {
+      "title": "Post-Millennium Problem 1",
+      "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
+      "score": 128
+    },
+    {
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "score": 157
+    },
+    {
+      "title": "The Teletext Museum",
+      "url": "https://teletext.mb21.co.uk/",
+      "score": 59
+    },
+    {
+      "title": "Found a backdoor on my NixOS laptop",
+      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "score": 550
+    },
+    {
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "score": 303
+    },
+    {
+      "title": "Dolphin Progress Release 2612",
+      "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+      "score": 89
     },
     {
       "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
       "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-      "score": 35
-    },
-    {
-      "title": "What makes a quantum programming language?",
-      "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
-      "score": 38
+      "score": 63
     },
     {
       "title": "A V.92 software modem that connects to real modems, plus the BBS",
       "url": "https://github.com/D-Modem",
-      "score": 35
+      "score": 67
     },
     {
-      "title": "Jev 1.16",
-      "url": "https://typesafe.ai/blog/jev-1-16",
-      "score": 136
+      "title": "Hardening Neural Networks for Space",
+      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+      "score": 27
+    },
+    {
+      "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
+      "url": "https://mindstalk.net/vinge/vinge-sing.html",
+      "score": 31
     },
     {
       "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
       "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
-      "score": 118
-    },
-    {
-      "title": "Show HN: Zr – Ruby compiler written in Ruby",
-      "url": "https://github.com/ryanseys/zr",
-      "score": 13
+      "score": 154
     }
   ]
 }
