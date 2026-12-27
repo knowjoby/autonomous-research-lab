@@ -2,144 +2,149 @@
   "papers": [],
   "discussions": [
     {
-      "title": "OSAI Defense: AI You Control, Not AI That Controls You",
-      "url": "https://osaidefense.org/",
-      "score": 33
+      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "score": 63
+    },
+    {
+      "title": "Asahi Linux Progress Linux 7.4",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "score": 79
+    },
+    {
+      "title": "Dav1d 1.6.0 Concorde",
+      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+      "score": 154
     },
     {
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "score": 927
+      "score": 1068
     },
     {
       "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
       "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-      "score": 153
+      "score": 368
     },
     {
-      "title": "Meta-Review Identifies What Works and What Doesn't, to Reduce Crime and Violence",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "score": 136
+    },
+    {
+      "title": "I spent 4 days trying to fake a human mouse",
+      "url": "https://sylvestre.dev/blog/human-mouse-movement",
+      "score": 37
+    },
+    {
+      "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
       "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
-      "score": 31
+      "score": 111
     },
     {
-      "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
-      "url": "https://tianxingwu.github.io/pages/WorldFlow/",
-      "score": 19
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
+      "score": 74
     },
     {
       "title": "Dither is a programming language for creative coding",
       "url": "https://dither-lang.netlify.app/",
-      "score": 32
+      "score": 104
     },
     {
-      "title": "New Model Decay",
-      "url": "https://jeremycai.com/writing/new-model-decay",
-      "score": 30
+      "title": "\"I Built a Camera Lens That Works Like the Human Eye\" [video]",
+      "url": "https://www.youtube.com/watch?v=C0heNYbhG3s",
+      "score": 26
     },
     {
-      "title": "Revisiting Windows NT circa April 1991",
-      "url": "https://www.pcjs.org/blog/2026/12/21/",
-      "score": 13
+      "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+      "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+      "score": 81
     },
     {
-      "title": "Show HN: An ESP32 Car Gauge",
-      "url": "https://github.com/zhengnanli/round-gauge",
-      "score": 40
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "score": 63
     },
     {
-      "title": "Parrot – Find tests that pass without testing anything",
-      "url": "https://github.com/ghassan-gaidi/parrot",
-      "score": 14
+      "title": "Stryker – What is mutation testing?",
+      "url": "https://stryker-mutator.io/docs/",
+      "score": 54
     },
     {
-      "title": "UK Pirate Radio – Archive of British pirate radio stations",
-      "url": "https://ukpirateradio.co.uk/",
-      "score": 167
-    },
-    {
-      "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
-      "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
-      "score": 47
+      "title": "ClassicTraffic – traffic camera timelapses from across the United States",
+      "url": "https://classictraffic.fyi/",
+      "score": 7
     },
     {
       "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
       "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
-      "score": 295
+      "score": 329
     },
     {
-      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
-      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-      "score": 145
+      "title": "UK Pirate Radio – Archive of British pirate radio stations",
+      "url": "https://ukpirateradio.co.uk/",
+      "score": 198
+    },
+    {
+      "title": "Revisiting Windows NT circa April 1991",
+      "url": "https://www.pcjs.org/blog/2026/12/21/",
+      "score": 72
+    },
+    {
+      "title": "Experimental Rust verifier for the SHRINCS signature scheme",
+      "url": "https://github.com/yuvadm/shrincs",
+      "score": 17
     },
     {
       "title": "The bitter lesson of biology: Compute doesn’t always win",
       "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-      "score": 339
+      "score": 411
+    },
+    {
+      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "score": 178
     },
     {
       "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
       "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
-      "score": 208
-    },
-    {
-      "title": "Screen refresh led engineer to open wrong valve in $95M Shell explosion [pdf]",
-      "url": "https://www.csb.gov/assets/1/20/shell_investigation_report_publication.pdf",
-      "score": 19
-    },
-    {
-      "title": "The Art of the Holzhausen",
-      "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
-      "score": 51
-    },
-    {
-      "title": "Roughly Here: Finds where you are from network delay alone",
-      "url": "https://roughlyhere.com/",
-      "score": 265
-    },
-    {
-      "title": "We Built the Saturn V",
-      "url": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
-      "score": 155
-    },
-    {
-      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-      "score": 175
+      "score": 235
     },
     {
       "title": "Kioxia develops firmware-based SSD recovery for radiation errors in orbit",
       "url": "https://www.eetasia.com/kioxia-receives-grant-to-develop-self-recovering-ssd-technology-for-low-earth-orbit/",
-      "score": 15
+      "score": 40
     },
     {
-      "title": "Rethinking the Linux desktop as a terminal multiplexer",
-      "url": "https://ratspace.io/",
-      "score": 62
+      "title": "Roughly Here: Finds where you are from network delay alone",
+      "url": "https://roughlyhere.com/",
+      "score": 319
     },
     {
-      "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
-      "url": "https://github.com/bazelbuild/bazel/issues/32824",
-      "score": 169
+      "title": "State of Obsidian 2026",
+      "url": "https://obsidian.md/2026/",
+      "score": 170
     },
     {
-      "title": "Europe builds world-class EVs – but will Americans pay the price?",
-      "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
-      "score": 17
+      "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
+      "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+      "score": 67
     },
     {
-      "title": "Why milk comes in bags in parts of Canada (2020)",
-      "url": "https://www.cbc.ca/radio/costofliving/we-answer-your-burning-questions-about-things-like-milk-bags-tariffs-condo-insurance-and-printer-cartridges-1.5409407/here-s-why-milk-comes-in-bags-in-parts-of-canada-1.5409420",
-      "score": 58
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "score": 203
     },
     {
-      "title": "Chia Amisola: There Are No Gardens on the Internet",
-      "url": "https://artlab.hyundai.com/commissions/chia-amisola-there-are-no-gardens-on-the-internet",
-      "score": 19
+      "title": "OSAI Defense",
+      "url": "https://osaidefense.org/",
+      "score": 146
     },
     {
-      "title": "How BART Works",
-      "url": "https://gaissmai.github.io/bart/",
-      "score": 31
+      "title": "We Built the Saturn V",
+      "url": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
+      "score": 178
     }
   ]
 }
