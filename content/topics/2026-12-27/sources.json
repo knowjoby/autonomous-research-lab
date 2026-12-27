@@ -2,149 +2,149 @@
   "papers": [],
   "discussions": [
     {
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "score": 199
+    },
+    {
+      "title": "Pulling Up the Ladder, Locking Down the Future",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "score": 125
+    },
+    {
       "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
       "url": "https://eprint.iacr.org/2026/3595",
-      "score": 63
+      "score": 394
+    },
+    {
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "score": 51
+    },
+    {
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "url": "https://tinyapps.org/",
+      "score": 169
+    },
+    {
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "score": 82
     },
     {
       "title": "Asahi Linux Progress Linux 7.4",
       "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-      "score": 79
-    },
-    {
-      "title": "Dav1d 1.6.0 Concorde",
-      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-      "score": 154
-    },
-    {
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "score": 1068
-    },
-    {
-      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-      "score": 368
-    },
-    {
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "url": "https://www.nippon.com/en/articles/-/58275",
-      "score": 136
+      "score": 320
     },
     {
       "title": "I spent 4 days trying to fake a human mouse",
       "url": "https://sylvestre.dev/blog/human-mouse-movement",
-      "score": 37
+      "score": 227
+    },
+    {
+      "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "score": 62
+    },
+    {
+      "title": "Dav1d 1.6.0 Concorde",
+      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+      "score": 229
+    },
+    {
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "score": 499
+    },
+    {
+      "title": "He was one of the World's most wanted men. So he bought a west African country",
+      "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+      "score": 180
+    },
+    {
+      "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
+      "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+      "score": 10
+    },
+    {
+      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "score": 112
+    },
+    {
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "score": 379
     },
     {
       "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
       "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
-      "score": 111
-    },
-    {
-      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-      "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
-      "score": 74
-    },
-    {
-      "title": "Dither is a programming language for creative coding",
-      "url": "https://dither-lang.netlify.app/",
-      "score": 104
+      "score": 177
     },
     {
       "title": "\"I Built a Camera Lens That Works Like the Human Eye\" [video]",
       "url": "https://www.youtube.com/watch?v=C0heNYbhG3s",
-      "score": 26
+      "score": 97
     },
     {
-      "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
-      "url": "https://tianxingwu.github.io/pages/WorldFlow/",
-      "score": 81
+      "title": "Full Birch and Swinnerton-Dyer Conjecture",
+      "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+      "score": 76
+    },
+    {
+      "title": "A geometric investigation of lunar orientation",
+      "url": "https://xnn.ch/research/lunar-orientation/",
+      "score": 5
+    },
+    {
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
+      "score": 134
+    },
+    {
+      "title": "Dither is a programming language for creative coding",
+      "url": "https://dither-lang.netlify.app/",
+      "score": 162
     },
     {
       "title": "Intel GPU D270: Software Ready for Evolving AI Models",
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-      "score": 63
+      "score": 114
     },
     {
-      "title": "Stryker – What is mutation testing?",
-      "url": "https://stryker-mutator.io/docs/",
-      "score": 54
+      "title": "Verified optimization for Doppio, a Lean proof checker",
+      "url": "https://leanprover.github.io/doppio/",
+      "score": 28
     },
     {
-      "title": "ClassicTraffic – traffic camera timelapses from across the United States",
-      "url": "https://classictraffic.fyi/",
-      "score": 7
+      "title": "Unraveling the Iridescence of Bird Feathers",
+      "url": "https://www.fau.eu/2026/12/news/dem-schillern-der-vogelfedern-auf-der-spur/",
+      "score": 25
+    },
+    {
+      "title": "Neural nets, fluids and splats on a 1988 console [video]",
+      "url": "https://twitter.com/gandamu_ml/status/2136341459129565560",
+      "score": 23
     },
     {
       "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
       "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
-      "score": 329
+      "score": 357
+    },
+    {
+      "title": "How Does the P-85 EPiano2 Bark?",
+      "url": "https://www.jefftk.com/p/how-does-the-p-85-epiano2-bark",
+      "score": 12
+    },
+    {
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "score": 1143
     },
     {
       "title": "UK Pirate Radio – Archive of British pirate radio stations",
       "url": "https://ukpirateradio.co.uk/",
-      "score": 198
-    },
-    {
-      "title": "Revisiting Windows NT circa April 1991",
-      "url": "https://www.pcjs.org/blog/2026/12/21/",
-      "score": 72
-    },
-    {
-      "title": "Experimental Rust verifier for the SHRINCS signature scheme",
-      "url": "https://github.com/yuvadm/shrincs",
-      "score": 17
-    },
-    {
-      "title": "The bitter lesson of biology: Compute doesn’t always win",
-      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-      "score": 411
-    },
-    {
-      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
-      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-      "score": 178
-    },
-    {
-      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
-      "score": 235
-    },
-    {
-      "title": "Kioxia develops firmware-based SSD recovery for radiation errors in orbit",
-      "url": "https://www.eetasia.com/kioxia-receives-grant-to-develop-self-recovering-ssd-technology-for-low-earth-orbit/",
-      "score": 40
-    },
-    {
-      "title": "Roughly Here: Finds where you are from network delay alone",
-      "url": "https://roughlyhere.com/",
-      "score": 319
-    },
-    {
-      "title": "State of Obsidian 2026",
-      "url": "https://obsidian.md/2026/",
-      "score": 170
-    },
-    {
-      "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
-      "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
-      "score": 67
-    },
-    {
-      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-      "score": 203
-    },
-    {
-      "title": "OSAI Defense",
-      "url": "https://osaidefense.org/",
-      "score": 146
-    },
-    {
-      "title": "We Built the Saturn V",
-      "url": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
-      "score": 178
+      "score": 229
     }
   ]
 }
