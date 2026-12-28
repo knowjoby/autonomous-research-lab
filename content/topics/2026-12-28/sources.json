@@ -2,144 +2,149 @@
   "papers": [],
   "discussions": [
     {
-      "title": "I Give Up on Games",
-      "url": "https://ivysly.com/blog/i-give-up-on-games",
-      "score": 133
+      "title": "Claymation with Three.js",
+      "url": "https://github.com/fournarin/claymation",
+      "score": 148
+    },
+    {
+      "title": "OpenSSH 10.7",
+      "url": "https://www.openssh.org/releasenotes.html",
+      "score": 352
+    },
+    {
+      "title": "Major Breach of Ansible's Official Registry",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "score": 32
+    },
+    {
+      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+      "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+      "score": 165
+    },
+    {
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "score": 1084
+    },
+    {
+      "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
+      "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
+      "score": 100
+    },
+    {
+      "title": "QBasically",
+      "url": "https://www.qbasically.com/",
+      "score": 76
+    },
+    {
+      "title": "Magic the Gathering and D&D staff have unionized",
+      "url": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory",
+      "score": 184
     },
     {
       "title": "Writing Leads to Thinking",
       "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
-      "score": 476
+      "score": 715
+    },
+    {
+      "title": "FastAPI now supports MCP (powered by FastMCP)",
+      "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+      "score": 117
     },
     {
       "title": "M4 Max on Linux: up to 2.8× the battery life",
       "url": "https://axxzywastaken.github.io/aurora-feed/",
-      "score": 566
+      "score": 710
     },
     {
-      "title": "Joining Thinking Machines",
-      "url": "https://www.andyrdt.com/posts/joining-thinking-machines",
-      "score": 64
+      "title": "U.S. has launched military strike on Cuba",
+      "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+      "score": 824
+    },
+    {
+      "title": "Dozens of New Polymarket Accounts Won well-timed Bets on US Attacking Cuba",
+      "url": "https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/dozens-of-newly-created-polymarket-accounts-won-bets-on-u-s-cuba-conflict-jODWC6IHOSoYhJbzvy3w",
+      "score": 32
     },
     {
       "title": "NetHack 5.0.1",
       "url": "https://www.nethack.org/common/index.html",
-      "score": 34
+      "score": 169
     },
     {
-      "title": "Playing Chess with Astra and Fable",
-      "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
-      "score": 83
+      "title": "Show HN: Outfit – Portable Ruby for Computers and Smartphones",
+      "url": "https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/",
+      "score": 21
     },
     {
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "score": 1654
+      "title": "Joining Thinking Machines",
+      "url": "https://www.andyrdt.com/posts/joining-thinking-machines",
+      "score": 159
     },
     {
-      "title": "University of Arizona Systems Down After Cybersecurity Incident",
-      "url": "https://it.arizona.edu/incident",
-      "score": 115
+      "title": "Fsend – Computer-to-computer file transfer",
+      "url": "https://github.com/polius/fsend",
+      "score": 64
     },
     {
-      "title": "U.S. Has Launched Military Strike on Cuba",
-      "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-      "score": 377
-    },
-    {
-      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-      "url": "https://status.ansible.community",
-      "score": 167
+      "title": "Neural nets, fluids and splats on a 1988 console [video]",
+      "url": "https://twitter.com/gandamu_ml/status/2136341459129565560",
+      "score": 36
     },
     {
       "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
       "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
-      "score": 26
+      "score": 298
     },
     {
-      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "url": "http://chunkofcoal.com/posts/gpu-json/",
-      "score": 594
+      "title": "SomebodyGPT – Humans Replace AI",
+      "url": "https://somebodygpt.com/",
+      "score": 319
     },
     {
-      "title": "AI in 2050: Three obsessions and a utopia",
-      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-      "score": 147
+      "title": "University of Arizona Systems Down After Cybersecurity Incident",
+      "url": "https://it.arizona.edu/incident",
+      "score": 206
     },
     {
-      "title": "A 3.7B-year-old continental core in Botswana is rewriting plate tectonics",
-      "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
-      "score": 45
+      "title": "Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account",
+      "url": "https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g",
+      "score": 22
+    },
+    {
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "score": 2309
+    },
+    {
+      "title": "US Military attack on Cuba violates international law says UN chief",
+      "url": "https://news.un.org/en/story/2026/12/1169081",
+      "score": 22
     },
     {
       "title": "Exploring CPU Caches",
       "url": "https://david.alvarezrosa.com/posts/exploring-cpu-caches/",
+      "score": 59
+    },
+    {
+      "title": "Unbricking a Fiio Echo Mini",
+      "url": "https://anarc.at/blog/2026-12-26-fiio-unbrick/",
       "score": 13
     },
     {
-      "title": "New Collision Attacks on SHA-512",
-      "url": "https://eprint.iacr.org/2026/3595",
-      "score": 625
+      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "url": "https://status.ansible.community",
+      "score": 215
     },
     {
-      "title": "My Little Software Factory",
-      "url": "https://obryant.dev/p/little-software-factory/",
-      "score": 102
-    },
-    {
-      "title": "Pulling up the ladder, locking down the future",
-      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "score": 1524
-    },
-    {
-      "title": "The Fault Lines Under the AI Boom",
-      "url": "https://www.innerkore.com/blog/ai-boom-fault-lines/",
-      "score": 9
-    },
-    {
-      "title": "FM Radio Cartridge for Game Boy",
-      "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
-      "score": 106
-    },
-    {
-      "title": "Insecure RSA Keys in China's Passport-Issuing Certificates",
-      "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
-      "score": 12
-    },
-    {
-      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-      "url": "https://tinyapps.org/",
-      "score": 397
-    },
-    {
-      "title": "Got a New Phone? Here's How to Melt Your Old One with Thermite",
-      "url": "https://theintercept.com/2026/12/25/how-to-erase-data-destroy-old-phone/",
-      "score": 17
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "score": 637
     },
     {
       "title": "Using Codex for echolocation on a Pixel 8",
       "url": "https://corlin.io/echo-orbit",
-      "score": 8
-    },
-    {
-      "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
-      "url": "https://arxiv.org/abs/2612.32252",
-      "score": 124
-    },
-    {
-      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
-      "url": "https://echo.ls/smb1-ace/",
-      "score": 91
-    },
-    {
-      "title": "Everything I know about arithmetic tensor geometry",
-      "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
-      "score": 185
-    },
-    {
-      "title": "My Most Ambitious Christmas Present Runs on a 13-Year-Old Kindle",
-      "url": "https://fabian-kuebler.com/posts/ambitious-christmas-present/",
-      "score": 33
+      "score": 81
     }
   ]
 }
