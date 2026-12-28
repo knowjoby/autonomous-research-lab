@@ -2,149 +2,144 @@
   "papers": [],
   "discussions": [
     {
-      "title": "M4 Max on Linux: up to 2.8× the battery life",
-      "url": "https://axxzywastaken.github.io/aurora-feed/",
-      "score": 346
+      "title": "I Give Up on Games",
+      "url": "https://ivysly.com/blog/i-give-up-on-games",
+      "score": 133
     },
     {
       "title": "Writing Leads to Thinking",
       "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
-      "score": 135
+      "score": 476
     },
     {
-      "title": "Pulling up the ladder, locking down the future",
-      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "score": 1312
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "score": 566
     },
     {
-      "title": "University of Arizona Systems Down After Cybersecurity Incident",
-      "url": "https://it.arizona.edu/incident",
-      "score": 40
+      "title": "Joining Thinking Machines",
+      "url": "https://www.andyrdt.com/posts/joining-thinking-machines",
+      "score": 64
+    },
+    {
+      "title": "NetHack 5.0.1",
+      "url": "https://www.nethack.org/common/index.html",
+      "score": 34
+    },
+    {
+      "title": "Playing Chess with Astra and Fable",
+      "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
+      "score": 83
     },
     {
       "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
       "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "score": 778
+      "score": 1654
+    },
+    {
+      "title": "University of Arizona Systems Down After Cybersecurity Incident",
+      "url": "https://it.arizona.edu/incident",
+      "score": 115
+    },
+    {
+      "title": "U.S. Has Launched Military Strike on Cuba",
+      "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+      "score": 377
     },
     {
       "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
       "url": "https://status.ansible.community",
-      "score": 116
+      "score": 167
     },
     {
-      "title": "AI in 2050: Three obsessions and a utopia",
-      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-      "score": 86
-    },
-    {
-      "title": "FM Radio Cartridge for Game Boy",
-      "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
-      "score": 16
+      "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+      "score": 26
     },
     {
       "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
       "url": "http://chunkofcoal.com/posts/gpu-json/",
-      "score": 532
+      "score": 594
     },
     {
-      "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
-      "url": "https://arxiv.org/abs/2612.32252",
-      "score": 66
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "score": 147
     },
     {
-      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
-      "url": "https://echo.ls/smb1-ace/",
-      "score": 65
+      "title": "A 3.7B-year-old continental core in Botswana is rewriting plate tectonics",
+      "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+      "score": 45
+    },
+    {
+      "title": "Exploring CPU Caches",
+      "url": "https://david.alvarezrosa.com/posts/exploring-cpu-caches/",
+      "score": 13
     },
     {
       "title": "New Collision Attacks on SHA-512",
       "url": "https://eprint.iacr.org/2026/3595",
-      "score": 585
+      "score": 625
     },
     {
       "title": "My Little Software Factory",
       "url": "https://obryant.dev/p/little-software-factory/",
-      "score": 31
+      "score": 102
     },
     {
-      "title": "The Fate of Classics",
-      "url": "https://acoup.blog/2026/12/04/collections-the-fate-of-classics/",
-      "score": 16
+      "title": "Pulling up the ladder, locking down the future",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "score": 1524
     },
     {
-      "title": "Why people don't use RSS readers",
-      "url": "https://dynomight.net/feed-readers/",
-      "score": 88
+      "title": "The Fault Lines Under the AI Boom",
+      "url": "https://www.innerkore.com/blog/ai-boom-fault-lines/",
+      "score": 9
     },
     {
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "score": 390
+      "title": "FM Radio Cartridge for Game Boy",
+      "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+      "score": 106
     },
     {
-      "title": "Everything I know about arithmetic tensor geometry",
-      "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
-      "score": 149
+      "title": "Insecure RSA Keys in China's Passport-Issuing Certificates",
+      "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+      "score": 12
     },
     {
       "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
       "url": "https://tinyapps.org/",
-      "score": 363
+      "score": 397
     },
     {
-      "title": "Model_Citizens: 40th Chaos Communication Congress",
-      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
-      "score": 246
+      "title": "Got a New Phone? Here's How to Melt Your Old One with Thermite",
+      "url": "https://theintercept.com/2026/12/25/how-to-erase-data-destroy-old-phone/",
+      "score": 17
     },
     {
-      "title": "Ove-the-Air Computation Uses Interference to Crunch Data",
-      "url": "https://spectrum.ieee.org/wireless-network-over-air-computation",
-      "score": 18
+      "title": "Using Codex for echolocation on a Pixel 8",
+      "url": "https://corlin.io/echo-orbit",
+      "score": 8
     },
     {
-      "title": "Asahi Linux Progress Linux 7.4",
-      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-      "score": 488
+      "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+      "url": "https://arxiv.org/abs/2612.32252",
+      "score": 124
     },
     {
-      "title": "Show HN: Multiplayer ADE for Teams Alignment",
-      "url": "https://chord.xerus.ai",
-      "score": 9
+      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+      "url": "https://echo.ls/smb1-ace/",
+      "score": 91
     },
     {
-      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
-      "score": 214
+      "title": "Everything I know about arithmetic tensor geometry",
+      "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+      "score": 185
     },
     {
-      "title": "DotMatrix: A coding font struck dot by dot",
-      "url": "https://gissio.github.io/font_DotMatrix/",
-      "score": 5
-    },
-    {
-      "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
-      "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
-      "score": 48
-    },
-    {
-      "title": "How to make atomically precise materials",
-      "url": "https://playground.thrice.me/mbe/",
-      "score": 13
-    },
-    {
-      "title": "New stool test detects 90% of colorectal cancer cases",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-      "score": 354
-    },
-    {
-      "title": "I built a camera lens that works like the human eye [video]",
-      "url": "https://www.youtube.com/watch?v=C0heNYbhG3s",
-      "score": 165
-    },
-    {
-      "title": "He was one of the world’s most wanted men, so he bought a west African country",
-      "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
-      "score": 335
+      "title": "My Most Ambitious Christmas Present Runs on a 13-Year-Old Kindle",
+      "url": "https://fabian-kuebler.com/posts/ambitious-christmas-present/",
+      "score": 33
     }
   ]
 }
