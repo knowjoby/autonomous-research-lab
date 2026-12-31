@@ -2,149 +2,149 @@
   "papers": [],
   "discussions": [
     {
+      "title": "Request Your Claude Data",
+      "url": "https://declauding.org/",
+      "score": 150
+    },
+    {
+      "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+      "url": "https://www.hallattorneys.com/dockets/anthropic",
+      "score": 10
+    },
+    {
+      "title": "We live in a poorly written sci-fi movie",
+      "url": "https://galshaya.com/sci-fi",
+      "score": 68
+    },
+    {
       "title": "NIST – Cryptographic Algorithm Transitions",
       "url": "https://csrc.nist.gov/projects/crypto-transitions",
-      "score": 173
+      "score": 470
     },
     {
       "title": "Ladybird is now available for Windows",
       "url": "https://ladybird.org/posts/windows-alpha/",
-      "score": 856
+      "score": 1050
+    },
+    {
+      "title": "Computer, Please",
+      "url": "https://computerplease.dev/",
+      "score": 123
+    },
+    {
+      "title": "Vegetables are now half as nutritious than 60 years ago",
+      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+      "score": 301
     },
     {
       "title": "How LLMs work, an intuitive and visual guide",
       "url": "https://www.jonathanlhuang.com/llms/",
-      "score": 664
+      "score": 904
     },
     {
-      "title": "Cryptography's Main-Character-Syndrome Problem",
-      "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
-      "score": 99
-    },
-    {
-      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
-      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
-      "score": 74
-    },
-    {
-      "title": "How to install Anubis on SteamOS",
-      "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
-      "score": 29
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "score": 360
     },
     {
       "title": "Down the USB-C rabbit hole",
       "url": "https://chuck.is/usb-c/",
-      "score": 286
-    },
-    {
-      "title": "RSS is the best social media network/platform/protocol, here's why",
-      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
-      "score": 278
+      "score": 379
     },
     {
       "title": "Shrooms.md – recreational drugs for your agent",
       "url": "https://github.com/xraymemory/shrooms.md",
-      "score": 362
+      "score": 478
     },
     {
-      "title": "When models prefer what humans strongly reject: Revision in open-ended domains",
-      "url": "https://arxiv.org/abs/2612.40127",
-      "score": 78
+      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+      "score": 145
     },
     {
-      "title": "Terminal Graphics Kit",
-      "url": "https://www.tgk.dev/",
-      "score": 91
+      "title": "Why I love Julia",
+      "url": "https://blog.ofdisorder.de/blogs/006.html",
+      "score": 111
     },
     {
-      "title": "What Are Humans Worth in a Post-AI World?",
-      "url": "https://www.geopolitechs.org/p/what-are-humans-worth-in-a-post-ai",
-      "score": 6
+      "title": "Running Windows NT on a PlayStation 2",
+      "url": "https://rgsilva.com/blog/ps2-nt/",
+      "score": 72
     },
     {
-      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
-      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
-      "score": 117
+      "title": "Card skimmer hiding inside an icon as an invisible 1px image",
+      "url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
+      "score": 80
     },
     {
-      "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
-      "url": "https://massr.net/maths/two-synthetic-rh/",
-      "score": 82
+      "title": "RSS is the modern web at a more sensible pace",
+      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "score": 371
     },
     {
-      "title": "SpaceX used Anthropic AI to train Grok",
-      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "score": 423
+      "title": "Rig the Slot Machine",
+      "url": "https://michaelshi.me/blog/rig-the-slot-machine",
+      "score": 11
     },
     {
-      "title": "Who gets the moon's radio spectrum?",
-      "url": "https://spectrum.ieee.org/moon-radio-spectrum",
-      "score": 71
+      "title": "A lightweight and fast UDP to TCP obfuscator in Rust",
+      "url": "https://github.com/dndx/phantun",
+      "score": 18
     },
     {
-      "title": "Effective ML Revisited (2011)",
-      "url": "https://blog.janestreet.com/effective-ml-revisited/",
-      "score": 6
+      "title": "What's Under VLC's Santa Hat?",
+      "url": "https://priyavr.at/blog/vlc-santa-hat/",
+      "score": 43
+    },
+    {
+      "title": "Thirteen Waters: Tasting Notes from a Sommelier",
+      "url": "https://www.theparisreview.org/blog/2026/01/06/thirteen-waters-tasting-notes-from-a-sommelier/",
+      "score": 3
     },
     {
       "title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
       "url": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3",
-      "score": 31
-    },
-    {
-      "title": "My Dinner with Rasputin (1924)",
-      "url": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/",
-      "score": 55
-    },
-    {
-      "title": "A list of websites that are closed for the holidays",
-      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-      "score": 366
+      "score": 79
     },
     {
       "title": "ARMing Java: digging into an obscure hardware JVM",
       "url": "https://fractalfir.github.io/generated_html/jazelle.html",
-      "score": 160
+      "score": 181
     },
     {
-      "title": "Past Imperfect: The art of telling the full story",
-      "url": "https://yalereview.org/article/yiyun-li-past-imperfect",
-      "score": 41
+      "title": "The stubborn genius of Theodore Major",
+      "url": "https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master",
+      "score": 84
     },
     {
-      "title": "Debunking the cats vs. snakes response time myth",
-      "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
-      "score": 105
+      "title": "Terminal Graphics Kit",
+      "url": "https://www.tgk.dev/",
+      "score": 142
     },
     {
-      "title": "AI is taking away my vacation",
-      "url": "https://mikolajbiernat.com/blog/ai-is-taking-away-my-vacation",
-      "score": 21
+      "title": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering",
+      "url": "https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering",
+      "score": 50
     },
     {
-      "title": "The Most Important Question of the Post-AI Era",
-      "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
-      "score": 5
+      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+      "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+      "score": 190
     },
     {
-      "title": "Surging electricity investment is transforming life in the global south",
-      "url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
-      "score": 106
+      "title": "Oooops they did it again [video]",
+      "url": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
+      "score": 76
     },
     {
-      "title": "A Forge for Fossil Repositories",
-      "url": "https://zeitforge.app/r/dmestas/quarry",
-      "score": 10
+      "title": "Who gets the moon's radio spectrum?",
+      "url": "https://spectrum.ieee.org/moon-radio-spectrum",
+      "score": 84
     },
     {
-      "title": "Why Copenhagen is the coolest place to knit",
-      "url": "https://www.ft.com/content/6ebd4c64-5dfc-4386-baca-1c495d3d1027",
-      "score": 30
-    },
-    {
-      "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
-      "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
-      "score": 53
+      "title": "How to install Anubis on SteamOS",
+      "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+      "score": 78
     }
   ]
 }
