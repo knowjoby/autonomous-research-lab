@@ -2,144 +2,144 @@
   "papers": [],
   "discussions": [
     {
-      "title": "Claude Sift Beacon Evidence",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "score": 431
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "score": 773
     },
     {
-      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-      "score": 190
+      "title": "Most frontier labs are tracking you, and you cannot stop them",
+      "url": "https://awfulaitools.com/blog",
+      "score": 124
+    },
+    {
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "score": 1182
+    },
+    {
+      "title": "Nimony 6.0.0 – The final evolution of Nim",
+      "url": "https://nimony.org/version_6_0_0.html",
+      "score": 58
+    },
+    {
+      "title": "Niri 26.12 Released",
+      "url": "https://lwn.net/Articles/1117144/",
+      "score": 108
+    },
+    {
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+      "score": 140
+    },
+    {
+      "title": "Google Glasses",
+      "url": "https://glasses.google/",
+      "score": 7
+    },
+    {
+      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+      "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
+      "score": 66
+    },
+    {
+      "title": "Performance Prompts",
+      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "score": 187
+    },
+    {
+      "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+      "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+      "score": 180
+    },
+    {
+      "title": "9,502 programming languages in one self-reproducing loop",
+      "url": "https://ghuntley.com/quine/",
+      "score": 107
     },
     {
       "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
       "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
-      "score": 71
+      "score": 206
+    },
+    {
+      "title": "Show HN: Raxis – I rebuilt PyTorch's core to understand how it works",
+      "url": "https://github.com/pgmesa/raxis",
+      "score": 13
+    },
+    {
+      "title": "Goodbye EC-256",
+      "url": "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256",
+      "score": 61
+    },
+    {
+      "title": "Nice Plaintext Formats",
+      "url": "https://aartaka.me/plaintext-formats.html",
+      "score": 62
     },
     {
       "title": "Cryptographic Algorithm Transitions",
       "url": "https://csrc.nist.gov/projects/crypto-transitions",
-      "score": 620
-    },
-    {
-      "title": "Ladybird is now available for Windows",
-      "url": "https://ladybird.org/posts/windows-alpha/",
-      "score": 1185
+      "score": 680
     },
     {
       "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
       "url": "https://github.com/sunmodza/picgrep",
-      "score": 60
-    },
-    {
-      "title": "I just stole $960 from the lemmy.1095. me spambots",
-      "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
-      "score": 33
-    },
-    {
-      "title": "Dark Magic with Matrix",
-      "url": "https://www.nijho.lt/post/dark-magic-with-matrix/",
-      "score": 15
-    },
-    {
-      "title": "WhatsApp's metadata collection undermines end-to-end encryption",
-      "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
-      "score": 281
+      "score": 159
     },
     {
       "title": "ARTEX attacks and how to stop them",
       "url": "https://stopartex.com/ttps",
-      "score": 33
+      "score": 135
+    },
+    {
+      "title": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+      "score": 46
+    },
+    {
+      "title": "Show HN: A word folding puzzle featuring a daily fox cartoon",
+      "url": "https://foxmot.com/",
+      "score": 29
+    },
+    {
+      "title": "Home Assistant, beyond the light switch",
+      "url": "https://dr-knz.net/ha/",
+      "score": 81
+    },
+    {
+      "title": "Maybe We're All a Bit Liable?",
+      "url": "https://leejo.github.io/2026/12/31/liability/",
+      "score": 82
+    },
+    {
+      "title": "Microsoft's AI Chief: 15 predictions for 2027",
+      "url": "https://x.com/mustafasuleyman/status/2137942334503370810",
+      "score": 41
+    },
+    {
+      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+      "score": 141
+    },
+    {
+      "title": "JD.com to train 100k engineers to run robots remotely",
+      "url": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/",
+      "score": 75
+    },
+    {
+      "title": "Unrequested \"safety\" changes by Claude",
+      "url": "https://claude-safety-audit.hambonethewise.workers.dev",
+      "score": 68
+    },
+    {
+      "title": "Kimi 3.2 Flash (332B)",
+      "url": "https://twitter.com/casper_hansen_/status/2138353458055131327",
+      "score": 106
     },
     {
       "title": "Computer, Please",
       "url": "https://computerplease.dev/",
-      "score": 247
-    },
-    {
-      "title": "Shrooms.md – recreational drugs for your agent",
-      "url": "https://github.com/xraymemory/shrooms.md",
-      "score": 605
-    },
-    {
-      "title": "Why I love Julia",
-      "url": "https://blog.ofdisorder.de/blogs/006.html",
-      "score": 199
-    },
-    {
-      "title": "Down the USB-C rabbit hole",
-      "url": "https://chuck.is/usb-c/",
-      "score": 452
-    },
-    {
-      "title": "California outlaws free AI tools that won't tag your pictures",
-      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
-      "score": 115
-    },
-    {
-      "title": "Cosmic Triangles Open a Window to the Origin of Time (2019)",
-      "url": "https://www.quantamagazine.org/the-origin-of-time-bootstrapped-from-fundamental-symmetries-20191029/",
-      "score": 15
-    },
-    {
-      "title": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering",
-      "url": "https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering",
-      "score": 112
-    },
-    {
-      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
-      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
-      "score": 180
-    },
-    {
-      "title": "Vegetables are now half as nutritious than 60 years ago?",
-      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
-      "score": 401
-    },
-    {
-      "title": "How LLMs work, an intuitive and visual guide",
-      "url": "https://www.jonathanlhuang.com/llms/",
-      "score": 1053
-    },
-    {
-      "title": "ARMing Java: digging into an obscure hardware JVM",
-      "url": "https://fractalfir.github.io/generated_html/jazelle.html",
-      "score": 202
-    },
-    {
-      "title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
-      "url": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3",
-      "score": 125
-    },
-    {
-      "title": "Oooops they did it again [video]",
-      "url": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
-      "score": 123
-    },
-    {
-      "title": "RSS is the modern web at a more sensible pace",
-      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
-      "score": 434
-    },
-    {
-      "title": "Decline of Beavers Might Be Responsible for the Link Between Uralic Languages",
-      "url": "https://www.iflscience.com/the-decline-of-beavers-might-be-responsible-for-the-curious-link-between-finnish-estonian-and-hungarian-85554",
-      "score": 6
-    },
-    {
-      "title": "The stubborn genius of Theodore Major",
-      "url": "https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master",
-      "score": 91
-    },
-    {
-      "title": "Card skimmer hiding inside an icon as an invisible 1px image",
-      "url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
-      "score": 146
-    },
-    {
-      "title": "Local privilege escalation in touchpad driver old Asus laptops",
-      "url": "https://www.cve.org/CVERecord?id=CVE-2026-137719",
-      "score": 13
+      "score": 311
     }
   ]
 }
