@@ -2,149 +2,144 @@
   "papers": [],
   "discussions": [
     {
-      "title": "Request Your Claude Data",
-      "url": "https://declauding.org/",
-      "score": 150
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "score": 431
     },
     {
-      "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
-      "url": "https://www.hallattorneys.com/dockets/anthropic",
-      "score": 10
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "score": 190
     },
     {
-      "title": "We live in a poorly written sci-fi movie",
-      "url": "https://galshaya.com/sci-fi",
-      "score": 68
+      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+      "score": 71
     },
     {
-      "title": "NIST – Cryptographic Algorithm Transitions",
+      "title": "Cryptographic Algorithm Transitions",
       "url": "https://csrc.nist.gov/projects/crypto-transitions",
-      "score": 470
+      "score": 620
     },
     {
       "title": "Ladybird is now available for Windows",
       "url": "https://ladybird.org/posts/windows-alpha/",
-      "score": 1050
+      "score": 1185
+    },
+    {
+      "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+      "url": "https://github.com/sunmodza/picgrep",
+      "score": 60
+    },
+    {
+      "title": "I just stole $960 from the lemmy.1095. me spambots",
+      "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+      "score": 33
+    },
+    {
+      "title": "Dark Magic with Matrix",
+      "url": "https://www.nijho.lt/post/dark-magic-with-matrix/",
+      "score": 15
+    },
+    {
+      "title": "WhatsApp's metadata collection undermines end-to-end encryption",
+      "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+      "score": 281
+    },
+    {
+      "title": "ARTEX attacks and how to stop them",
+      "url": "https://stopartex.com/ttps",
+      "score": 33
     },
     {
       "title": "Computer, Please",
       "url": "https://computerplease.dev/",
-      "score": 123
-    },
-    {
-      "title": "Vegetables are now half as nutritious than 60 years ago",
-      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
-      "score": 301
-    },
-    {
-      "title": "How LLMs work, an intuitive and visual guide",
-      "url": "https://www.jonathanlhuang.com/llms/",
-      "score": 904
-    },
-    {
-      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
-      "score": 360
-    },
-    {
-      "title": "Down the USB-C rabbit hole",
-      "url": "https://chuck.is/usb-c/",
-      "score": 379
+      "score": 247
     },
     {
       "title": "Shrooms.md – recreational drugs for your agent",
       "url": "https://github.com/xraymemory/shrooms.md",
-      "score": 478
-    },
-    {
-      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
-      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
-      "score": 145
+      "score": 605
     },
     {
       "title": "Why I love Julia",
       "url": "https://blog.ofdisorder.de/blogs/006.html",
-      "score": 111
+      "score": 199
     },
     {
-      "title": "Running Windows NT on a PlayStation 2",
-      "url": "https://rgsilva.com/blog/ps2-nt/",
-      "score": 72
+      "title": "Down the USB-C rabbit hole",
+      "url": "https://chuck.is/usb-c/",
+      "score": 452
     },
     {
-      "title": "Card skimmer hiding inside an icon as an invisible 1px image",
-      "url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
-      "score": 80
+      "title": "California outlaws free AI tools that won't tag your pictures",
+      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+      "score": 115
     },
     {
-      "title": "RSS is the modern web at a more sensible pace",
-      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
-      "score": 371
-    },
-    {
-      "title": "Rig the Slot Machine",
-      "url": "https://michaelshi.me/blog/rig-the-slot-machine",
-      "score": 11
-    },
-    {
-      "title": "A lightweight and fast UDP to TCP obfuscator in Rust",
-      "url": "https://github.com/dndx/phantun",
-      "score": 18
-    },
-    {
-      "title": "What's Under VLC's Santa Hat?",
-      "url": "https://priyavr.at/blog/vlc-santa-hat/",
-      "score": 43
-    },
-    {
-      "title": "Thirteen Waters: Tasting Notes from a Sommelier",
-      "url": "https://www.theparisreview.org/blog/2026/01/06/thirteen-waters-tasting-notes-from-a-sommelier/",
-      "score": 3
-    },
-    {
-      "title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
-      "url": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3",
-      "score": 79
-    },
-    {
-      "title": "ARMing Java: digging into an obscure hardware JVM",
-      "url": "https://fractalfir.github.io/generated_html/jazelle.html",
-      "score": 181
-    },
-    {
-      "title": "The stubborn genius of Theodore Major",
-      "url": "https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master",
-      "score": 84
-    },
-    {
-      "title": "Terminal Graphics Kit",
-      "url": "https://www.tgk.dev/",
-      "score": 142
+      "title": "Cosmic Triangles Open a Window to the Origin of Time (2019)",
+      "url": "https://www.quantamagazine.org/the-origin-of-time-bootstrapped-from-fundamental-symmetries-20191029/",
+      "score": 15
     },
     {
       "title": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering",
       "url": "https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering",
-      "score": 50
+      "score": 112
     },
     {
-      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
-      "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
-      "score": 190
+      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+      "score": 180
+    },
+    {
+      "title": "Vegetables are now half as nutritious than 60 years ago?",
+      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+      "score": 401
+    },
+    {
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "score": 1053
+    },
+    {
+      "title": "ARMing Java: digging into an obscure hardware JVM",
+      "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+      "score": 202
+    },
+    {
+      "title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
+      "url": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3",
+      "score": 125
     },
     {
       "title": "Oooops they did it again [video]",
       "url": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
-      "score": 76
+      "score": 123
     },
     {
-      "title": "Who gets the moon's radio spectrum?",
-      "url": "https://spectrum.ieee.org/moon-radio-spectrum",
-      "score": 84
+      "title": "RSS is the modern web at a more sensible pace",
+      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "score": 434
     },
     {
-      "title": "How to install Anubis on SteamOS",
-      "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
-      "score": 78
+      "title": "Decline of Beavers Might Be Responsible for the Link Between Uralic Languages",
+      "url": "https://www.iflscience.com/the-decline-of-beavers-might-be-responsible-for-the-curious-link-between-finnish-estonian-and-hungarian-85554",
+      "score": 6
+    },
+    {
+      "title": "The stubborn genius of Theodore Major",
+      "url": "https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master",
+      "score": 91
+    },
+    {
+      "title": "Card skimmer hiding inside an icon as an invisible 1px image",
+      "url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
+      "score": 146
+    },
+    {
+      "title": "Local privilege escalation in touchpad driver old Asus laptops",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-137719",
+      "score": 13
     }
   ]
 }
