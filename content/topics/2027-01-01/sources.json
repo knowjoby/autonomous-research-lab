@@ -2,144 +2,144 @@
   "papers": [],
   "discussions": [
     {
-      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-      "url": "https://github.com/openai/codex/issues/71902",
-      "score": 470
+      "title": "TRELLIS.3",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "score": 91
+    },
+    {
+      "title": "localhost has automatic subdomains",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "score": 580
+    },
+    {
+      "title": "What if the bottleneck is software demand, not supply?",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "score": 83
+    },
+    {
+      "title": "Public Domain Day 2027 in Literature",
+      "url": "https://standardebooks.org/blog/public-domain-day-2027",
+      "score": 92
+    },
+    {
+      "title": "Chongqing on Cyberpunk 35mm",
+      "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+      "score": 65
+    },
+    {
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "score": 29
+    },
+    {
+      "title": "Functor, Applicative, Monad",
+      "url": "https://vitez.me/functor-applicative-monad",
+      "score": 50
+    },
+    {
+      "title": "Statular (YC S23) Is Hiring a Founding Legal Engineer",
+      "url": "https://www.workatastartup.com/jobs/130666",
+      "score": 1
+    },
+    {
+      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "score": 291
     },
     {
       "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
       "url": "https://thelastshelf.org/",
-      "score": 638
+      "score": 942
     },
     {
       "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
       "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
-      "score": 230
+      "score": 493
     },
     {
-      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
-      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
-      "score": 91
+      "title": "The Bell: A Muon Detecting Christmas Ornament",
+      "url": "https://github.com/idlehandsdev/the-bell",
+      "score": 15
     },
     {
       "title": "River-1-Base: 2.66T-parameter open-weight model",
       "url": "https://river.ai/river-1-base",
-      "score": 894
+      "score": 1018
     },
     {
-      "title": "How bad a disaster will it take to slow down AI development?",
-      "url": "https://economist.com/briefing/2026/12/30/how-bad-a-disaster-will-it-take-to-slow-down-ai-development",
-      "score": 5
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "score": 266
     },
     {
-      "title": "Another jaguar spotted in Arizona, raising hope for species in US",
-      "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
-      "score": 90
+      "title": "Show HN: Big Wide – A social network built on RSS",
+      "url": "https://bigwide.net/",
+      "score": 19
+    },
+    {
+      "title": "How not to release historic source code (2024)",
+      "url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
+      "score": 93
+    },
+    {
+      "title": "Crusader Kings III and AI Use",
+      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+      "score": 54
+    },
+    {
+      "title": "Welp, my thesis problem is probably solved now",
+      "url": "https://juliptic.github.io/posts/2026/12/welp/",
+      "score": 81
+    },
+    {
+      "title": "DINO.mp4: A tiny vision model compiled to H.264",
+      "url": "https://github.com/dimentary/dino-mp4",
+      "score": 24
+    },
+    {
+      "title": "Alternative Firmware for Oasis Mini Sand Tables",
+      "url": "https://thrl.ing/",
+      "score": 20
+    },
+    {
+      "title": "FreeBSD Is Ready for 2038",
+      "url": "https://vivianvoss.net/blog/freebsd-2038",
+      "score": 79
+    },
+    {
+      "title": "A list of disposable email domains",
+      "url": "https://github.com/disposable-email-domains/disposable-email-domains",
+      "score": 17
+    },
+    {
+      "title": "Blood on Z80: Porting a 2026 Systems Language to a 1976 Processor",
+      "url": "https://tinycomputers.io/posts/blood-on-z80-porting-a-systems-language-to-a-retroshield-emulator.html",
+      "score": 36
+    },
+    {
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "score": 146
+    },
+    {
+      "title": "Lisp Interpreter in SQL (2025)",
+      "url": "https://explainextended.com/2025/12/31/happy-new-year-17/",
+      "score": 56
+    },
+    {
+      "title": "I Built an Image Forensics Tool. Then It Lost a Boat",
+      "url": "https://www.argeliuslabs.com/i-built-an-image-forensics-tool-then-it-lost-a-boat/",
+      "score": 6
     },
     {
       "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
       "url": "https://github.com/ianchitdas/Cadence",
-      "score": 8
+      "score": 83
     },
     {
-      "title": "Squid reveal a different evolutionary route to complex nervous systems",
-      "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
-      "score": 123
-    },
-    {
-      "title": "Bliss lies on the other side of boredom",
-      "url": "https://www.henrikkarlsson.xyz/p/boredom",
-      "score": 158
-    },
-    {
-      "title": "Optimus Gen 3 plays soccer [video]",
-      "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
-      "score": 168
-    },
-    {
-      "title": "Espix: A small Unix-like operating system for the ESP32",
-      "url": "https://github.com/RoanBrand/espix",
-      "score": 92
-    },
-    {
-      "title": "\"Read Kierkegaard. And Flush.\"",
-      "url": "https://oldster.substack.com/p/read-kierkegaard-and-flush",
-      "score": 44
-    },
-    {
-      "title": "Open Problems in History",
-      "url": "https://historyproblems.com/about",
-      "score": 180
-    },
-    {
-      "title": "Keeping SSH keys off my laptop",
-      "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
-      "score": 142
-    },
-    {
-      "title": "Grok 5",
-      "url": "https://spacexsi.com/news/grok-5",
-      "score": 1040
-    },
-    {
-      "title": "The Joy of Kintsugi",
-      "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
-      "score": 82
-    },
-    {
-      "title": "Beating Posits at Their Own Game: Takum Arithmetic",
-      "url": "https://arxiv.org/abs/2404.18603",
-      "score": 8
-    },
-    {
-      "title": "Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser",
-      "url": "https://omalled.com/projects/apps/uncraq/",
-      "score": 24
-    },
-    {
-      "title": "Humans will walk on the Moon again before HS2 is finished",
-      "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
-      "score": 115
-    },
-    {
-      "title": "TinyGo on a Macintosh Plus",
-      "url": "https://dave.cheney.net/tinygo-m68k/",
-      "score": 47
-    },
-    {
-      "title": "When Dennis Hopper learned his father faked his death to spy in WWII",
-      "url": "https://faroutmagazine.co.uk/day-dennis-hopper-found-out-his-father-faked-his-death/",
-      "score": 60
-    },
-    {
-      "title": "Home Assistant, beyond the light switch",
-      "url": "https://dr-knz.net/ha/",
-      "score": 180
-    },
-    {
-      "title": "1950s television – 6 channels, live streaming",
-      "url": "https://1950stelevision.com/",
-      "score": 49
-    },
-    {
-      "title": "A new generation of futexes",
-      "url": "https://lwn.net/Articles/1102988/",
-      "score": 64
-    },
-    {
-      "title": "Nice Plaintext Formats",
-      "url": "https://aartaka.me/plaintext-formats.html",
-      "score": 144
-    },
-    {
-      "title": "First year of Paseo, and what's next",
-      "url": "https://paseo.sh/blog/first-year-of-paseo",
-      "score": 40
-    },
-    {
-      "title": "The $25B Eigenvector (2006) [pdf]",
-      "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
-      "score": 98
+      "title": "We exposed customer account details on December 30",
+      "url": "https://37signals.com/notice/2026-12-30/post-mortem",
+      "score": 90
     }
   ]
 }
