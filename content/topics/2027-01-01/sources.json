@@ -2,144 +2,144 @@
   "papers": [],
   "discussions": [
     {
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "score": 470
+    },
+    {
       "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
       "url": "https://thelastshelf.org/",
-      "score": 164
+      "score": 638
+    },
+    {
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+      "score": 230
+    },
+    {
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "score": 91
     },
     {
       "title": "River-1-Base: 2.66T-parameter open-weight model",
       "url": "https://river.ai/river-1-base",
-      "score": 747
+      "score": 894
     },
     {
-      "title": "The Joy of Kintsugi",
-      "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
-      "score": 27
+      "title": "How bad a disaster will it take to slow down AI development?",
+      "url": "https://economist.com/briefing/2026/12/30/how-bad-a-disaster-will-it-take-to-slow-down-ai-development",
+      "score": 5
+    },
+    {
+      "title": "Another jaguar spotted in Arizona, raising hope for species in US",
+      "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
+      "score": 90
+    },
+    {
+      "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+      "url": "https://github.com/ianchitdas/Cadence",
+      "score": 8
     },
     {
       "title": "Squid reveal a different evolutionary route to complex nervous systems",
       "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
-      "score": 41
+      "score": 123
     },
     {
       "title": "Bliss lies on the other side of boredom",
       "url": "https://www.henrikkarlsson.xyz/p/boredom",
-      "score": 44
+      "score": 158
     },
     {
-      "title": "Claude Sift Beacon Evidence",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "score": 798
-    },
-    {
-      "title": "TinyGo on a Macintosh Plus",
-      "url": "https://dave.cheney.net/tinygo-m68k/",
-      "score": 16
-    },
-    {
-      "title": "Open Problems in History",
-      "url": "https://historyproblems.com/about",
-      "score": 137
-    },
-    {
-      "title": "Grok 5",
-      "url": "https://spacexsi.com/news/grok-5",
-      "score": 879
-    },
-    {
-      "title": "Keeping SSH keys off my laptop",
-      "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
-      "score": 58
-    },
-    {
-      "title": "When Dennis Hopper learned his father faked his death to spy in WWII",
-      "url": "https://faroutmagazine.co.uk/day-dennis-hopper-found-out-his-father-faked-his-death/",
-      "score": 21
-    },
-    {
-      "title": "Brain scans show children with ADHD fall into 2 opposite neurological profiles",
-      "url": "https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles",
-      "score": 45
-    },
-    {
-      "title": "The $25B Eigenvector (2006) [pdf]",
-      "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
-      "score": 84
-    },
-    {
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "title": "Optimus Gen 3 plays soccer [video]",
+      "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
       "score": 168
-    },
-    {
-      "title": "The Art of Spying",
-      "url": "https://engelsbergideas.com/essays/the-art-of-spying/",
-      "score": 18
-    },
-    {
-      "title": "1950s television – 6 channels, live streaming",
-      "url": "https://1950stelevision.com/",
-      "score": 22
-    },
-    {
-      "title": "FreeBSD Is Ready for 2038",
-      "url": "https://vivianvoss.net/blog/freebsd-2038",
-      "score": 26
-    },
-    {
-      "title": "Humans will walk on the moon again before HS2 is finished",
-      "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
-      "score": 75
     },
     {
       "title": "Espix: A small Unix-like operating system for the ESP32",
       "url": "https://github.com/RoanBrand/espix",
-      "score": 20
+      "score": 92
     },
     {
-      "title": "A new generation of futexes",
-      "url": "https://lwn.net/Articles/1102988/",
-      "score": 19
+      "title": "\"Read Kierkegaard. And Flush.\"",
+      "url": "https://oldster.substack.com/p/read-kierkegaard-and-flush",
+      "score": 44
     },
     {
-      "title": "The Rest Is Noise",
-      "url": "https://blog.coredump.cx/p/the-rest-is-noise",
-      "score": 19
+      "title": "Open Problems in History",
+      "url": "https://historyproblems.com/about",
+      "score": 180
     },
     {
-      "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
-      "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
-      "score": 42
+      "title": "Keeping SSH keys off my laptop",
+      "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+      "score": 142
     },
     {
-      "title": "Why you can't get into big marathons anymore",
-      "url": "https://cannyrun.com/evidence/why-you-cant-get-into-big-marathons/",
-      "score": 36
+      "title": "Grok 5",
+      "url": "https://spacexsi.com/news/grok-5",
+      "score": 1040
     },
     {
-      "title": "Fil-C Forks",
-      "url": "https://fil-c.org/forks",
-      "score": 119
+      "title": "The Joy of Kintsugi",
+      "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
+      "score": 82
+    },
+    {
+      "title": "Beating Posits at Their Own Game: Takum Arithmetic",
+      "url": "https://arxiv.org/abs/2404.18603",
+      "score": 8
+    },
+    {
+      "title": "Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser",
+      "url": "https://omalled.com/projects/apps/uncraq/",
+      "score": 24
+    },
+    {
+      "title": "Humans will walk on the Moon again before HS2 is finished",
+      "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+      "score": 115
+    },
+    {
+      "title": "TinyGo on a Macintosh Plus",
+      "url": "https://dave.cheney.net/tinygo-m68k/",
+      "score": 47
+    },
+    {
+      "title": "When Dennis Hopper learned his father faked his death to spy in WWII",
+      "url": "https://faroutmagazine.co.uk/day-dennis-hopper-found-out-his-father-faked-his-death/",
+      "score": 60
     },
     {
       "title": "Home Assistant, beyond the light switch",
       "url": "https://dr-knz.net/ha/",
-      "score": 148
+      "score": 180
     },
     {
-      "title": "Alain Carpentier Has Died. His Cardiac Surgery Innovations Saved Millions",
-      "url": "https://www.nytimes.com/2026/12/28/science/alain-carpentier-dead.html",
-      "score": 8
+      "title": "1950s television – 6 channels, live streaming",
+      "url": "https://1950stelevision.com/",
+      "score": 49
     },
     {
-      "title": "BeanDeck: A Z80 Cyberdeck",
-      "url": "https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/",
-      "score": 21
+      "title": "A new generation of futexes",
+      "url": "https://lwn.net/Articles/1102988/",
+      "score": 64
     },
     {
-      "title": "Decline of beavers might be responsible for the link between Uralic languages",
-      "url": "https://www.iflscience.com/the-decline-of-beavers-might-be-responsible-for-the-curious-link-between-finnish-estonian-and-hungarian-85554",
-      "score": 24
+      "title": "Nice Plaintext Formats",
+      "url": "https://aartaka.me/plaintext-formats.html",
+      "score": 144
+    },
+    {
+      "title": "First year of Paseo, and what's next",
+      "url": "https://paseo.sh/blog/first-year-of-paseo",
+      "score": 40
+    },
+    {
+      "title": "The $25B Eigenvector (2006) [pdf]",
+      "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+      "score": 98
     }
   ]
 }
