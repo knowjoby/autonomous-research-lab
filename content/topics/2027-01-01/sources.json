@@ -2,134 +2,144 @@
   "papers": [],
   "discussions": [
     {
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "url": "https://thelastshelf.org/",
+      "score": 164
+    },
+    {
       "title": "River-1-Base: 2.66T-parameter open-weight model",
       "url": "https://river.ai/river-1-base",
-      "score": 486
+      "score": 747
     },
     {
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-      "score": 89
+      "title": "The Joy of Kintsugi",
+      "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
+      "score": 27
     },
     {
-      "title": "Open Problems in History",
-      "url": "https://historyproblems.com/about",
-      "score": 57
+      "title": "Squid reveal a different evolutionary route to complex nervous systems",
+      "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+      "score": 41
+    },
+    {
+      "title": "Bliss lies on the other side of boredom",
+      "url": "https://www.henrikkarlsson.xyz/p/boredom",
+      "score": 44
     },
     {
       "title": "Claude Sift Beacon Evidence",
       "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "score": 586
+      "score": 798
+    },
+    {
+      "title": "TinyGo on a Macintosh Plus",
+      "url": "https://dave.cheney.net/tinygo-m68k/",
+      "score": 16
+    },
+    {
+      "title": "Open Problems in History",
+      "url": "https://historyproblems.com/about",
+      "score": 137
     },
     {
       "title": "Grok 5",
       "url": "https://spacexsi.com/news/grok-5",
-      "score": 585
+      "score": 879
     },
     {
-      "title": "Satoshi's miner, the PS3, and a 17-year-old memory leak",
-      "url": "https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/",
-      "score": 42
+      "title": "Keeping SSH keys off my laptop",
+      "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+      "score": 58
     },
     {
-      "title": "Fil-C Forks",
-      "url": "https://fil-c.org/forks",
-      "score": 47
+      "title": "When Dennis Hopper learned his father faked his death to spy in WWII",
+      "url": "https://faroutmagazine.co.uk/day-dennis-hopper-found-out-his-father-faked-his-death/",
+      "score": 21
     },
     {
-      "title": "No One Knows What's Coming",
-      "url": "https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/",
-      "score": 56
+      "title": "Brain scans show children with ADHD fall into 2 opposite neurological profiles",
+      "url": "https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles",
+      "score": 45
     },
     {
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "score": 1277
+      "title": "The $25B Eigenvector (2006) [pdf]",
+      "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+      "score": 84
     },
     {
-      "title": "Plaud – Cybersecurity Incident",
-      "url": "https://security.plaud.ai/notice",
-      "score": 15
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "score": 168
     },
     {
-      "title": "Open Source is Not Nough: Doug Moen on Curv and STEPS",
-      "url": "https://alexalejandre.com/interviews/doug-moen/",
-      "score": 23
+      "title": "The Art of Spying",
+      "url": "https://engelsbergideas.com/essays/the-art-of-spying/",
+      "score": 18
     },
     {
-      "title": "Mating calls of black drum fish might be the source of Tampa’s thumping bass",
-      "url": "https://www.atlasobscura.com/articles/could-fish-sex-be-keeping-florida-residents-up-at-night",
-      "score": 33
+      "title": "1950s television – 6 channels, live streaming",
+      "url": "https://1950stelevision.com/",
+      "score": 22
     },
     {
-      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
-      "url": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
-      "score": 48
+      "title": "FreeBSD Is Ready for 2038",
+      "url": "https://vivianvoss.net/blog/freebsd-2038",
+      "score": 26
     },
     {
-      "title": "Nimony 6.0.0 – The final evolution of Nim",
-      "url": "https://nimony.org/version_6_0_0.html",
-      "score": 143
+      "title": "Humans will walk on the moon again before HS2 is finished",
+      "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+      "score": 75
     },
     {
-      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-      "url": "https://twitter.com/thdxr/status/2138493207973376212",
-      "score": 285
+      "title": "Espix: A small Unix-like operating system for the ESP32",
+      "url": "https://github.com/RoanBrand/espix",
+      "score": 20
     },
     {
-      "title": "\"Good Enough\" Local Inference on Mac",
-      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
-      "score": 239
+      "title": "A new generation of futexes",
+      "url": "https://lwn.net/Articles/1102988/",
+      "score": 19
     },
     {
-      "title": "Eliminating Dead Code: Strategies and Risks",
-      "url": "https://www.sei.cmu.edu/blog/eliminating-dead-code-strategies-and-risks/",
-      "score": 14
-    },
-    {
-      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
-      "url": "https://orlp.net/blog/anchorsort/",
-      "score": 85
+      "title": "The Rest Is Noise",
+      "url": "https://blog.coredump.cx/p/the-rest-is-noise",
+      "score": 19
     },
     {
       "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
       "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
-      "score": 13
+      "score": 42
     },
     {
-      "title": "Performance Prompts",
-      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
-      "score": 300
+      "title": "Why you can't get into big marathons anymore",
+      "url": "https://cannyrun.com/evidence/why-you-cant-get-into-big-marathons/",
+      "score": 36
     },
     {
-      "title": "Niri 26.12 Released",
-      "url": "https://lwn.net/Articles/1117144/",
-      "score": 173
+      "title": "Fil-C Forks",
+      "url": "https://fil-c.org/forks",
+      "score": 119
     },
     {
-      "title": "End-to-End Encryption Is Not the End of the Story: Signal, WhatsApp [video]",
-      "url": "https://media.ccc.de/v/40c3-2718-end-to-end-encryption-is-not-the-end-of-the-story-security-and-privacy-issues-in-signal-whatsapp-co",
-      "score": 130
+      "title": "Home Assistant, beyond the light switch",
+      "url": "https://dr-knz.net/ha/",
+      "score": 148
     },
     {
-      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
-      "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
-      "score": 130
+      "title": "Alain Carpentier Has Died. His Cardiac Surgery Innovations Saved Millions",
+      "url": "https://www.nytimes.com/2026/12/28/science/alain-carpentier-dead.html",
+      "score": 8
     },
     {
-      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
-      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
-      "score": 263
+      "title": "BeanDeck: A Z80 Cyberdeck",
+      "url": "https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/",
+      "score": 21
     },
     {
-      "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
-      "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
-      "score": 401
-    },
-    {
-      "title": "9,502 programming languages in one self-reproducing loop",
-      "url": "https://ghuntley.com/quine/",
-      "score": 162
+      "title": "Decline of beavers might be responsible for the link between Uralic languages",
+      "url": "https://www.iflscience.com/the-decline-of-beavers-might-be-responsible-for-the-curious-link-between-finnish-estonian-and-hungarian-85554",
+      "score": 24
     }
   ]
 }
