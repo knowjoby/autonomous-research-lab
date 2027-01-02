@@ -4,127 +4,132 @@
     {
       "title": "Stewart Brand has died",
       "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
-      "score": 300
+      "score": 592
+    },
+    {
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "score": 351
+    },
+    {
+      "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+      "url": "https://font.subf.dev/?v=8",
+      "score": 103
     },
     {
       "title": "StarCraft Ghost Full Game Restored (Mostly)",
       "url": "https://ghost.hack.build",
-      "score": 63
-    },
-    {
-      "title": "2026 in LLMs: The year of tools in a loop",
-      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
-      "score": 149
-    },
-    {
-      "title": "Stewart Brand Has Died",
-      "url": "http://oldvcr.blogspot.com/2027/01/stewart-brand-has-died.html",
-      "score": 13
-    },
-    {
-      "title": "TRELLIS.3",
-      "url": "https://microsoft.github.io/TRELLIS.3/",
-      "score": 755
-    },
-    {
-      "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
-      "url": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
-      "score": 17
+      "score": 205
     },
     {
       "title": "3D printing: How we print our own server parts",
       "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
-      "score": 23
+      "score": 163
     },
     {
-      "title": "Vim flaw allows Linux, macOS command execution when opening files",
-      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
-      "score": 199
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "score": 297
+    },
+    {
+      "title": "TRELLIS.3",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "score": 819
+    },
+    {
+      "title": "Teaching Novice Computing and Programming in the Agentic AI Era",
+      "url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/",
+      "score": 3
+    },
+    {
+      "title": "How many hours does it take to make a friend?",
+      "url": "https://journals.sagepub.com/doi/epub/10.1177/0265407518761225",
+      "score": 76
+    },
+    {
+      "title": "My 250-kilowatt home radar system",
+      "url": "https://beala.substack.com/p/my-250-kilowatt-home-radar-system",
+      "score": 93
     },
     {
       "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
       "url": "https://ooopsie.dev/",
-      "score": 206
-    },
-    {
-      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
-      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
-      "score": 202
+      "score": 254
     },
     {
       "title": "What if the bottleneck is software demand, not supply?",
       "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
-      "score": 547
+      "score": 630
     },
     {
-      "title": "Detecting speech without AI in just 18 KiB of C",
-      "url": "https://arxiv.org/abs/2612.49265",
-      "score": 195
+      "title": "Vim flaw allows Linux, macOS command execution when opening files",
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "score": 280
+    },
+    {
+      "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+      "url": "https://spacexsi.com/legal/terms-of-service",
+      "score": 197
     },
     {
       "title": "Turn your Mermaid architecture into claymotion",
       "url": "https://suvirbhargav.github.io/claymaid/",
-      "score": 72
+      "score": 153
     },
     {
-      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
-      "url": "https://www.petervijeh.com/projects/iran-strike",
-      "score": 212
+      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "score": 233
     },
     {
-      "title": "The frustrations of Show HN in the AI age",
-      "url": "https://timjansen.id/p/feed/post/21",
-      "score": 345
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "score": 250
     },
     {
       "title": "River-1-Base: 2.66T-parameter open-weight model",
       "url": "https://river.ai/river-1-base",
-      "score": 1095
+      "score": 1122
+    },
+    {
+      "title": "Fonts Can Do What?",
+      "url": "https://techiavellian.com/fonts-can-do-what",
+      "score": 14
+    },
+    {
+      "title": "The Anthropocene Reviewed: Auld Lang Syne (2019) [audio]",
+      "url": "https://www.wnycstudios.org/podcasts/anthropocene-reviewed/episodes/anthropocene-reviewed-auld-lang-syne",
+      "score": 3
+    },
+    {
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "score": 405
+    },
+    {
+      "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+      "url": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
+      "score": 52
     },
     {
       "title": "Is there anything left in the dream of cold fusion?",
       "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
-      "score": 83
-    },
-    {
-      "title": "The Art of Spying",
-      "url": "https://engelsbergideas.com/essays/the-art-of-spying/",
-      "score": 33
-    },
-    {
-      "title": "OpenAudible has been discontinued",
-      "url": "https://openaudible.org/",
-      "score": 63
-    },
-    {
-      "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
-      "url": "https://www.heliosinc.ai/engineer",
-      "score": 1
+      "score": 110
     },
     {
       "title": "Newer Claude seems more willing to implement user tracking",
       "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-      "score": 286
+      "score": 319
+    },
+    {
+      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "url": "https://www.petervijeh.com/projects/iran-strike",
+      "score": 334
     },
     {
       "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
       "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
-      "score": 76
-    },
-    {
-      "title": "Weirdstuff Warehouse Reopens",
-      "url": "https://weirdstuff.com/",
-      "score": 67
-    },
-    {
-      "title": "Outperforming Rust's HashMap with 300 Lines of C",
-      "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
-      "score": 59
-    },
-    {
-      "title": "6K Monitors",
-      "url": "https://etbe.coker.com.au/2027/01/01/6k-monitors/",
-      "score": 91
+      "score": 99
     }
   ]
 }
