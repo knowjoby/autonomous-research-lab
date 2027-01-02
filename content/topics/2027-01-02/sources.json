@@ -2,134 +2,144 @@
   "papers": [],
   "discussions": [
     {
+      "title": "'Dracula,' 'Frankenstein,' and More Classics Enter the Public Domain in 2027",
+      "url": "https://www.polygon.com/public-domain-list-2027/",
+      "score": 77
+    },
+    {
+      "title": "CoMaps release 2026.12.27 – Indoor maps",
+      "url": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/",
+      "score": 271
+    },
+    {
+      "title": "3D cutaway of the USS Enterprise (NCC-1701-D)",
+      "url": "https://42-decks.vercel.app/",
+      "score": 363
+    },
+    {
+      "title": "Secret Messages in the New York Times",
+      "url": "https://glthr.com/secret-messages-in-the-new-york-times",
+      "score": 71
+    },
+    {
+      "title": "France Wants More ID Checks. Its ID Agency Just Got Hacked. Again",
+      "url": "https://reclaimthenet.org/france-ants-id-agency-hacked-again-social-media-id-checks",
+      "score": 267
+    },
+    {
+      "title": "Old Dell Optiplex running 27B model at 15 tps",
+      "url": "https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server/",
+      "score": 89
+    },
+    {
       "title": "Stewart Brand has died",
       "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
-      "score": 592
+      "score": 840
     },
     {
       "title": "Blood language: More sweat and tears than proper benchmarking",
       "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
-      "score": 351
+      "score": 694
+    },
+    {
+      "title": "Amazon loads its lorries onto trains to cross the Alps",
+      "url": "https://www.railwaypro.com/wp/amazon-loads-its-lorries-onto-trains-to-cross-the-alps/",
+      "score": 53
+    },
+    {
+      "title": "I don't get the 'Weight-Space Programming' hype",
+      "url": "https://char.lt/blog/2027/01/on-weight-space-programming/",
+      "score": 84
+    },
+    {
+      "title": "Toronto Subway (Typeface)",
+      "url": "https://en.wikipedia.org/wiki/Toronto_Subway_(typeface)",
+      "score": 71
+    },
+    {
+      "title": "AI doesn't seem to have lifted productivity",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+      "score": 181
     },
     {
       "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
       "url": "https://font.subf.dev/?v=8",
-      "score": 103
+      "score": 225
     },
     {
       "title": "StarCraft Ghost Full Game Restored (Mostly)",
       "url": "https://ghost.hack.build",
-      "score": 205
+      "score": 301
     },
     {
-      "title": "3D printing: How we print our own server parts",
-      "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
-      "score": 163
-    },
-    {
-      "title": "2026 in LLMs: The year of tools in a loop",
-      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
-      "score": 297
-    },
-    {
-      "title": "TRELLIS.3",
-      "url": "https://microsoft.github.io/TRELLIS.3/",
-      "score": 819
-    },
-    {
-      "title": "Teaching Novice Computing and Programming in the Agentic AI Era",
-      "url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/",
-      "score": 3
-    },
-    {
-      "title": "How many hours does it take to make a friend?",
-      "url": "https://journals.sagepub.com/doi/epub/10.1177/0265407518761225",
-      "score": 76
+      "title": "CP/M 2.2 on Physical Hardware",
+      "url": "https://tinycomputers.io/posts/cpm-on-physical-retroshield-z80.html",
+      "score": 23
     },
     {
       "title": "My 250-kilowatt home radar system",
       "url": "https://beala.substack.com/p/my-250-kilowatt-home-radar-system",
-      "score": 93
+      "score": 295
     },
     {
-      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
-      "url": "https://ooopsie.dev/",
-      "score": 254
+      "title": "Show HN: Japanese Bug Fights but it's just a signed distance field",
+      "url": "https://hellojomp.com/sdf/",
+      "score": 62
     },
     {
-      "title": "What if the bottleneck is software demand, not supply?",
-      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
-      "score": 630
+      "title": "3D printing: How we print our own server parts",
+      "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
+      "score": 258
     },
     {
-      "title": "Vim flaw allows Linux, macOS command execution when opening files",
-      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
-      "score": 280
+      "title": "Show HN: I hacked my Nothing Ear earbuds to measure my heart rate",
+      "url": "https://mohsin.xyz/blog/earbuds-that-hear-my-heartbeat",
+      "score": 6
     },
     {
       "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
       "url": "https://spacexsi.com/legal/terms-of-service",
-      "score": 197
+      "score": 476
     },
     {
-      "title": "Turn your Mermaid architecture into claymotion",
-      "url": "https://suvirbhargav.github.io/claymaid/",
-      "score": 153
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "score": 408
     },
     {
-      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
-      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
-      "score": 233
-    },
-    {
-      "title": "Detecting speech without AI in just 18 KiB of C",
-      "url": "https://arxiv.org/abs/2612.49265",
-      "score": 250
-    },
-    {
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "url": "https://river.ai/river-1-base",
-      "score": 1122
+      "title": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+      "score": 74
     },
     {
       "title": "Fonts Can Do What?",
       "url": "https://techiavellian.com/fonts-can-do-what",
-      "score": 14
+      "score": 95
     },
     {
-      "title": "The Anthropocene Reviewed: Auld Lang Syne (2019) [audio]",
-      "url": "https://www.wnycstudios.org/podcasts/anthropocene-reviewed/episodes/anthropocene-reviewed-auld-lang-syne",
-      "score": 3
+      "title": "TRELLIS.3",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "score": 872
     },
     {
-      "title": "The frustrations of Show HN in the AI age",
-      "url": "https://timjansen.id/p/feed/post/21",
-      "score": 405
+      "title": "How many hours does it take to make a friend?",
+      "url": "https://journals.sagepub.com/doi/epub/10.1177/0265407518761225",
+      "score": 148
     },
     {
-      "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
-      "url": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
-      "score": 52
+      "title": "How to Turn Off Smart TV Snooping Features",
+      "url": "https://www.consumerreports.org/electronics/privacy/how-to-turn-off-smart-tv-snooping-features-a4840102036/",
+      "score": 36
     },
     {
-      "title": "Is there anything left in the dream of cold fusion?",
-      "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
-      "score": 110
+      "title": "What if the bottleneck is software demand, not supply?",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "score": 702
     },
     {
-      "title": "Newer Claude seems more willing to implement user tracking",
-      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-      "score": 319
-    },
-    {
-      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
-      "url": "https://www.petervijeh.com/projects/iran-strike",
-      "score": 334
-    },
-    {
-      "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
-      "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
-      "score": 99
+      "title": "Vim flaw allows Linux, macOS command execution when opening files",
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "score": 326
     }
   ]
 }
